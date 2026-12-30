@@ -1,0 +1,48 @@
+{
+  "smag": [
+    { "id": "frisk", "navn": "Frisk" },
+    { "id": "soed", "navn": "Sød" },
+    { "id": "syrlig", "navn": "Sur / syrlig" },
+    { "id": "bitter", "navn": "Bitter" },
+    { "id": "frugtig", "navn": "Frugtig" },
+    { "id": "cremet", "navn": "Cremet" },
+    { "id": "krydret", "navn": "Krydret" }
+  ],
+  "spiritus": [
+    { "id": "gin", "navn": "Gin" },
+    { "id": "rom", "navn": "Rom" },
+    { "id": "vodka", "navn": "Vodka" },
+    { "id": "whisky", "navn": "Whisky" },
+    { "id": "cognac", "navn": "Cognac" },
+    { "id": "tequila", "navn": "Tequila" },
+    { "id": "bobler", "navn": "Bobler" },
+    { "id": "vin", "navn": "Hvidvin" }
+  ],
+  "quiz": [
+    { "id": "alkohol", "spoergsmaal": "Med eller uden alkohol?", "svar": [
+      { "navn": "Med alkohol", "krav": { "alkohol": true } },
+      { "navn": "Uden alkohol", "krav": { "alkohol": false } },
+      { "navn": "Lige meget" } ] },
+    { "id": "sodsur", "spoergsmaal": "Sødt, surt eller bittert?", "svar": [
+      { "navn": "Sødt", "oensker": { "smag": "soed" } },
+      { "navn": "Surt / syrligt", "oensker": { "smag": "syrlig" } },
+      { "navn": "Bittert", "oensker": { "smag": "bitter" } },
+      { "navn": "Lige meget" } ] },
+    { "id": "stil", "spoergsmaal": "Hvad har du mest lyst til?", "svar": [
+      { "navn": "Noget friskt", "oensker": { "smag": "frisk" } },
+      { "navn": "Noget frugtigt", "oensker": { "smag": "frugtig" } },
+      { "navn": "Noget cremet", "oensker": { "smag": "cremet" } },
+      { "navn": "Noget krydret", "oensker": { "smag": "krydret" } } ] },
+    { "id": "spiritus", "kun_med_alkohol": true, "spoergsmaal": "Har du en favorit?", "svar": [
+      { "navn": "Gin eller vodka", "oensker": { "spiritus": ["gin", "vodka"] } },
+      { "navn": "Rom eller tequila", "oensker": { "spiritus": ["rom", "tequila"] } },
+      { "navn": "Whisky eller cognac", "oensker": { "spiritus": ["whisky", "cognac"] } },
+      { "navn": "Bobler eller vin", "oensker": { "spiritus": ["bobler", "vin"] } },
+      { "navn": "Lige meget" } ] },
+    { "id": "styrke", "kun_med_alkohol": true, "spoergsmaal": "Hvor stærk må den være?", "svar": [
+      { "navn": "Let", "oensker": { "styrke": "let" } },
+      { "navn": "Mellem", "oensker": { "styrke": "mellem" } },
+      { "navn": "Stærk", "oensker": { "styrke": "staerk" } },
+      { "navn": "Lige meget" } ] }
+  ]
+}

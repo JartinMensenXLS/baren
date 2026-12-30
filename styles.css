@@ -1,0 +1,72 @@
+:root {
+  --bg: #0e0d12; --flade: #1b1922; --tekst: #f4ead5; --svag: #c4b99f; --guld: #e0b354;
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+[hidden] { display: none !important; }
+html { touch-action: manipulation; }
+body {
+  margin: 0; background: var(--bg); color: var(--tekst);
+  font: 22px/1.45 -apple-system, system-ui, sans-serif;
+  -webkit-user-select: none; user-select: none; -webkit-touch-callout: none;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+header { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 20px; flex-wrap: wrap; }
+nav { display: flex; gap: 12px; }
+button, input, select, summary { font: inherit; color: inherit; min-height: 56px; border-radius: 14px; }
+button { background: var(--flade); border: 1px solid #5a4d2e; padding: 8px 20px; cursor: pointer; }
+button:active { border-color: var(--guld); }
+#logo { background: none; border: 0; color: var(--guld); font: 32px Georgia, serif; }
+main { max-width: 1000px; margin: 0 auto; padding: 0 20px 60px; }
+h1, h2 { font-family: Georgia, serif; color: var(--guld); line-height: 1.2; }
+h1 { font-size: 36px; margin: 12px 0; }
+h2 { font-size: 28px; margin: 28px 0 12px; }
+.svag, small { color: var(--svag); font-size: 20px; }
+em { display: block; color: var(--guld); font-style: normal; font-size: 20px; }
+input { width: 100%; background: var(--flade); border: 1px solid #5a4d2e; padding: 8px 18px; margin-bottom: 16px; user-select: text; -webkit-user-select: text; }
+
+.fliser { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; }
+.flise { min-height: 76px; font-size: 24px; }
+.store .flise { min-height: 110px; font-size: 28px; }
+.flise.guld { background: var(--guld); color: #17120a; font-weight: 700; }
+
+.kortliste { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; margin-bottom: 20px; }
+.kort { display: flex; gap: 18px; align-items: center; text-align: left; padding: 18px; }
+.kort span span, .kort strong, .kort small { display: block; }
+.kort strong { font-size: 28px; font-family: Georgia, serif; }
+.glas svg { width: 56px; height: 75px; flex: none; }
+
+.top { display: flex; gap: 24px; align-items: center; }
+.top .glas svg { width: 90px; height: 120px; }
+.ingredienser { list-style: none; padding: 0; font-size: 26px; }
+.ingredienser li { display: flex; gap: 18px; padding: 10px 0; border-bottom: 1px solid #333; }
+.maal { flex: 0 0 9em; color: var(--guld); font-weight: 700; }
+.trin { font-size: 26px; padding-left: 1.4em; }
+.trin li { margin-bottom: 14px; }
+.advarsel { background: #3a1d17; border: 2px solid #ff9b7a; border-radius: 14px; padding: 12px 18px; font-size: 24px; }
+
+.vare { display: grid; grid-template-columns: 1fr repeat(3, 100px); gap: 10px; align-items: center; margin-bottom: 10px; }
+.status[aria-pressed="true"] { font-weight: 700; color: #10100c; }
+.status.har[aria-pressed="true"] { background: #8fd18a; }
+.status.lav[aria-pressed="true"] { background: #f0c35b; }
+.status.tom[aria-pressed="true"] { background: #ff9b7a; }
+
+.flasker { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+.flasker [aria-pressed="true"] { background: var(--guld); color: #17120a; font-weight: 700; }
+summary { cursor: pointer; padding: 12px 0; color: var(--guld); }
+select { width: 100%; background: var(--flade); border: 1px solid #5a4d2e; padding: 8px 14px; margin-bottom: 16px; }
+.genveje { position: sticky; top: env(safe-area-inset-top); z-index: 1; flex-wrap: wrap; gap: 8px; padding: 10px 0; background: var(--bg); border-bottom: 1px solid #5a4d2e; }
+.genveje button { font-size: 20px; padding: 8px 14px; }
+section { scroll-margin-top: 150px; }
+.fold { width: 100%; text-align: left; color: var(--guld); font: 28px Georgia, serif; }
+.soeger .krop[hidden] { display: block !important; }
+.fold-alle { display: flex; gap: 8px; margin-top: 12px; }
+.fold-alle button { font-size: 20px; }
+.maerke > span { padding-left: 24px; color: var(--svag); }
+.vis-maerker { margin: 0 0 16px 24px; font-size: 20px; color: var(--guld); }
+.fjern { margin-left: 10px; font-size: 20px; }
+
+@media (max-width: 560px) {
+  .vare { grid-template-columns: repeat(3, 1fr); }
+  .vare > span { grid-column: 1 / -1; }
+  .kortliste { grid-template-columns: 1fr; }
+}

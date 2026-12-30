@@ -1,0 +1,373 @@
+[
+  { "id": "gin-tonic", "navn": "Gin & Tonic", "beskrivelse": "Frisk, tør og let bitter.", "smag": ["frisk", "bitter"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#dfeee6",
+    "ingredienser": [ { "id": "gin", "maengde": 4, "enhed": "cl" }, { "id": "tonic", "maengde": 12, "enhed": "cl" }, { "id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true, "erstatning": ["citron", "agurk"] }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset helt op med is.", "Hæld gin i.", "Top med tonic og rør forsigtigt én gang.", "Pynt med en båd lime."] },
+
+  { "id": "dark-n-stormy", "navn": "Dark 'n' Stormy", "beskrivelse": "Mørk rom med skarp ingefær.", "smag": ["krydret", "frisk"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#b0702a",
+    "ingredienser": [ { "id": "moerk-rom", "maengde": 5, "enhed": "cl" }, { "id": "ginger-beer", "maengde": 10, "enhed": "cl" }, { "id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld ginger beer i.", "Hæld forsigtigt rommen ovenpå, så den lægger sig øverst.", "Pynt med lime."] },
+
+  { "id": "moscow-mule", "navn": "Moscow Mule", "beskrivelse": "Vodka, ingefær og lime. Meget forfriskende.", "smag": ["frisk", "krydret"], "styrke": "mellem", "svaerhed": 1, "glas": "Kobberkrus eller highballglas", "farve": "#e8d7a0",
+    "ingredienser": [ { "id": "vodka", "maengde": 4.5, "enhed": "cl" }, { "id": "ginger-beer", "maengde": 12, "enhed": "cl" }, { "id": "limesaft", "maengde": 1, "enhed": "cl", "erstatning": ["lime"] }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld vodka og limesaft i.", "Top med ginger beer og rør én gang."] },
+
+  { "id": "cuba-libre", "navn": "Cuba Libre", "beskrivelse": "Rom og cola med et skvæt lime.", "smag": ["soed", "frisk"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#5a2e17",
+    "ingredienser": [ { "id": "lys-rom", "maengde": 5, "enhed": "cl", "erstatning": ["moerk-rom"] }, { "id": "cola", "maengde": 12, "enhed": "cl" }, { "id": "limesaft", "maengde": 1, "enhed": "cl", "erstatning": ["lime"] }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld rom og limesaft i.", "Top med cola og rør én gang."] },
+
+  { "id": "aperol-spritz", "navn": "Aperol Spritz", "beskrivelse": "Let, boblende og bittersød.", "smag": ["bitter", "frisk"], "styrke": "let", "svaerhed": 1, "glas": "Stort vinglas", "farve": "#f2792b",
+    "ingredienser": [ { "id": "prosecco", "maengde": 9, "enhed": "cl" }, { "id": "aperol", "maengde": 6, "enhed": "cl" }, { "id": "danskvand", "maengde": 3, "enhed": "cl" }, { "id": "appelsin", "maengde": 1, "enhed": "skive", "valgfri": true }, { "id": "isterninger" } ],
+    "trin": ["Fyld vinglasset med is.", "Hæld prosecco i.", "Tilsæt Aperol og et skvæt danskvand.", "Rør let og pynt med en appelsinskive."] },
+
+  { "id": "negroni", "navn": "Negroni", "beskrivelse": "Tør, bitter og kraftig klassiker.", "smag": ["bitter"], "styrke": "staerk", "svaerhed": 2, "glas": "Lavt glas", "farve": "#b3231b",
+    "ingredienser": [ { "id": "gin", "maengde": 3, "enhed": "cl" }, { "id": "campari", "maengde": 3, "enhed": "cl" }, { "id": "soed-vermouth", "maengde": 3, "enhed": "cl" }, { "id": "appelsin", "maengde": 1, "enhed": "skive", "valgfri": true }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld gin, Campari og vermouth i.", "Rør i cirka 20 sekunder.", "Pynt med appelsin."] },
+
+  { "id": "americano", "navn": "Americano", "beskrivelse": "Negroniens lettere og boblende fætter.", "smag": ["bitter", "frisk"], "styrke": "let", "svaerhed": 1, "glas": "Highballglas", "farve": "#c2402a",
+    "ingredienser": [ { "id": "campari", "maengde": 3, "enhed": "cl" }, { "id": "soed-vermouth", "maengde": 3, "enhed": "cl" }, { "id": "danskvand", "maengde": 6, "enhed": "cl" }, { "id": "appelsin", "maengde": 1, "enhed": "skive", "valgfri": true }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld Campari og vermouth i.", "Top med danskvand og rør let."] },
+
+  { "id": "old-fashioned", "navn": "Old Fashioned", "beskrivelse": "Rund og kraftig whisky med et strejf af sødme.", "smag": ["bitter", "krydret"], "styrke": "staerk", "svaerhed": 2, "glas": "Lavt glas", "farve": "#c47a24",
+    "ingredienser": [ { "id": "whisky", "maengde": 4.5, "enhed": "cl" }, { "id": "sukkerknald", "maengde": 1, "enhed": "stk", "erstatning": ["sukkersirup"] }, { "id": "angostura", "maengde": 2, "enhed": "stænk" }, { "id": "appelsin", "maengde": 1, "enhed": "stykke skal", "valgfri": true }, { "id": "isterninger" } ],
+    "trin": ["Læg sukkeret i glasset og dryp bitter på.", "Tilsæt et par dråber vand og mas til sukkeret er opløst.", "Fyld med is og hæld whisky i.", "Rør roligt og pynt med appelsinskal."] },
+
+  { "id": "whisky-sour", "navn": "Whisky Sour", "beskrivelse": "Syrlig og blød med whisky og citron.", "smag": ["syrlig", "soed"], "styrke": "mellem", "svaerhed": 3, "glas": "Lavt glas", "farve": "#e0a638",
+    "ingredienser": [ { "id": "whisky", "maengde": 4.5, "enhed": "cl" }, { "id": "citronsaft", "maengde": 3, "enhed": "cl", "erstatning": ["citron"] }, { "id": "sukkersirup", "maengde": 1.5, "enhed": "cl" }, { "id": "aeggehvide", "maengde": 2, "enhed": "cl", "valgfri": true }, { "id": "isterninger" } ],
+    "trin": ["Kom whisky, citronsaft, sirup og evt. æggehvide i en shaker.", "Fyld med is og ryst hårdt i 15 sekunder.", "Si over i et glas med frisk is."] },
+
+  { "id": "amaretto-sour", "navn": "Amaretto Sour", "beskrivelse": "Sød mandelsmag med frisk syre.", "smag": ["soed", "syrlig"], "styrke": "let", "svaerhed": 3, "glas": "Lavt glas", "farve": "#d18b33",
+    "ingredienser": [ { "id": "amaretto", "maengde": 4.5, "enhed": "cl" }, { "id": "citronsaft", "maengde": 3, "enhed": "cl", "erstatning": ["citron"] }, { "id": "sukkersirup", "maengde": 0.5, "enhed": "cl", "valgfri": true }, { "id": "isterninger" } ],
+    "trin": ["Kom det hele i en shaker med is.", "Ryst i 15 sekunder.", "Si over i et glas med frisk is."] },
+
+  { "id": "mojito", "navn": "Mojito", "beskrivelse": "Mynte, lime og rom med bobler.", "smag": ["frisk", "syrlig"], "styrke": "mellem", "svaerhed": 3, "glas": "Highballglas", "farve": "#cfe8b0",
+    "ingredienser": [ { "id": "lys-rom", "maengde": 4.5, "enhed": "cl" }, { "id": "limesaft", "maengde": 2, "enhed": "cl", "erstatning": ["lime"] }, { "id": "roersukker", "maengde": 2, "enhed": "tsk", "erstatning": ["sukkersirup"] }, { "id": "mynte", "maengde": 6, "enhed": "blade" }, { "id": "danskvand", "maengde": 6, "enhed": "cl" }, { "id": "isterninger" } ],
+    "trin": ["Kom mynte, sukker og limesaft i glasset.", "Tryk let på mynten med en mudler. Den må ikke rives i stykker.", "Fyld med is og hæld rom i.", "Top med danskvand og rør nedefra og op."] },
+
+  { "id": "daiquiri", "navn": "Daiquiri", "beskrivelse": "Ren og skarp: rom, lime og sukker.", "smag": ["syrlig", "frisk"], "styrke": "staerk", "svaerhed": 3, "glas": "Cocktailglas", "farve": "#e9efc0",
+    "ingredienser": [ { "id": "lys-rom", "maengde": 6, "enhed": "cl" }, { "id": "limesaft", "maengde": 2, "enhed": "cl", "erstatning": ["lime"] }, { "id": "sukkersirup", "maengde": 1, "enhed": "cl" }, { "id": "isterninger" } ],
+    "trin": ["Kom det hele i en shaker med is.", "Ryst hårdt i 15 sekunder.", "Si over i et koldt cocktailglas uden is."] },
+
+  { "id": "margarita", "navn": "Margarita", "beskrivelse": "Tequila og lime, syrlig og kontant.", "smag": ["syrlig"], "styrke": "staerk", "svaerhed": 3, "glas": "Cocktailglas", "farve": "#dfe79a",
+    "ingredienser": [ { "id": "tequila", "maengde": 5, "enhed": "cl" }, { "id": "triple-sec", "maengde": 2, "enhed": "cl" }, { "id": "limesaft", "maengde": 1.5, "enhed": "cl", "erstatning": ["lime"] }, { "id": "isterninger" } ],
+    "trin": ["Kom det hele i en shaker med is.", "Ryst i 15 sekunder.", "Si over i glasset. Pynt evt. kanten med salt."] },
+
+  { "id": "cosmopolitan", "navn": "Cosmopolitan", "beskrivelse": "Lyserød, frisk og let syrlig.", "smag": ["frugtig", "syrlig"], "styrke": "staerk", "svaerhed": 3, "glas": "Cocktailglas", "farve": "#e0486a",
+    "ingredienser": [ { "id": "vodka", "maengde": 4, "enhed": "cl" }, { "id": "triple-sec", "maengde": 1.5, "enhed": "cl" }, { "id": "tranebaerjuice", "maengde": 3, "enhed": "cl" }, { "id": "limesaft", "maengde": 1.5, "enhed": "cl", "erstatning": ["lime"] }, { "id": "isterninger" } ],
+    "trin": ["Kom det hele i en shaker med is.", "Ryst i 15 sekunder.", "Si over i et koldt cocktailglas."] },
+
+  { "id": "white-russian", "navn": "White Russian", "beskrivelse": "Cremet kaffedrink, næsten en dessert.", "smag": ["cremet", "soed"], "styrke": "mellem", "svaerhed": 1, "glas": "Lavt glas", "farve": "#c9a57a",
+    "ingredienser": [ { "id": "vodka", "maengde": 5, "enhed": "cl" }, { "id": "kaffelikoer", "maengde": 2, "enhed": "cl" }, { "id": "floede", "maengde": 3, "enhed": "cl" }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld vodka og kaffelikør i.", "Hæld fløden forsigtigt ovenpå."] },
+
+  { "id": "espresso-martini", "navn": "Espresso Martini", "beskrivelse": "Kaffe, vodka og et tæt skum.", "smag": ["bitter", "soed"], "styrke": "mellem", "svaerhed": 3, "glas": "Cocktailglas", "farve": "#3f2416",
+    "ingredienser": [ { "id": "vodka", "maengde": 5, "enhed": "cl" }, { "id": "kaffelikoer", "maengde": 3, "enhed": "cl" }, { "id": "espresso", "maengde": 3, "enhed": "cl" }, { "id": "sukkersirup", "maengde": 1, "enhed": "cl", "valgfri": true }, { "id": "isterninger" } ],
+    "trin": ["Bryg espresso og lad den køle et øjeblik.", "Kom det hele i en shaker fyldt med is.", "Ryst meget hårdt i 20 sekunder, så der kommer skum.", "Si over i et koldt cocktailglas."] },
+
+  { "id": "irish-coffee", "navn": "Irish Coffee", "beskrivelse": "Varm kaffe med whiskey og fløde.", "smag": ["cremet", "soed"], "styrke": "mellem", "svaerhed": 2, "glas": "Glas med hank", "farve": "#4a2a18",
+    "ingredienser": [ { "id": "irsk-whiskey", "maengde": 5, "enhed": "cl", "erstatning": ["whisky"] }, { "id": "kaffe", "maengde": 12, "enhed": "cl" }, { "id": "roersukker", "maengde": 2, "enhed": "tsk", "erstatning": ["sukkersirup"] }, { "id": "floede", "maengde": 5, "enhed": "cl" } ],
+    "trin": ["Varm glasset med kogende vand og hæld det ud.", "Kom sukker, whiskey og varm kaffe i og rør.", "Pisk fløden ganske let.", "Hæld fløden ovenpå over bagsiden af en ske."] },
+
+  { "id": "french-connection", "navn": "French Connection", "beskrivelse": "Cognac og amaretto til den stille stund.", "smag": ["soed"], "styrke": "staerk", "svaerhed": 1, "glas": "Lavt glas", "farve": "#a85a1f",
+    "ingredienser": [ { "id": "cognac", "maengde": 3.5, "enhed": "cl" }, { "id": "amaretto", "maengde": 3.5, "enhed": "cl" }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld cognac og amaretto i.", "Rør roligt et par gange."] },
+
+  { "id": "horses-neck", "navn": "Horse's Neck", "beskrivelse": "Cognac og ginger ale med citronskal.", "smag": ["frisk", "krydret"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#d9a441",
+    "ingredienser": [ { "id": "cognac", "maengde": 4, "enhed": "cl" }, { "id": "ginger-ale", "maengde": 12, "enhed": "cl" }, { "id": "angostura", "maengde": 1, "enhed": "stænk", "valgfri": true }, { "id": "citron", "maengde": 1, "enhed": "lang skræl", "valgfri": true }, { "id": "isterninger" } ],
+    "trin": ["Læg citronskrællen i glasset og fyld med is.", "Hæld cognac i.", "Top med ginger ale og rør én gang."] },
+
+  { "id": "kir-royale", "navn": "Kir Royale", "beskrivelse": "Champagne med solbær.", "smag": ["frugtig", "soed"], "styrke": "let", "svaerhed": 1, "glas": "Champagneglas", "farve": "#a8285a",
+    "ingredienser": [ { "id": "champagne", "maengde": 9, "enhed": "cl", "erstatning": ["prosecco"] }, { "id": "creme-de-cassis", "maengde": 1, "enhed": "cl" } ],
+    "trin": ["Hæld crème de cassis i glasset.", "Fyld langsomt op med kold champagne."] },
+
+  { "id": "champagnecocktail", "navn": "Champagnecocktail", "beskrivelse": "Festlig klassiker med perlende sukkerknald.", "smag": ["soed", "bitter"], "styrke": "mellem", "svaerhed": 1, "glas": "Champagneglas", "farve": "#f0cf7a",
+    "ingredienser": [ { "id": "champagne", "maengde": 9, "enhed": "cl", "erstatning": ["prosecco"] }, { "id": "cognac", "maengde": 1, "enhed": "cl" }, { "id": "sukkerknald", "maengde": 1, "enhed": "stk" }, { "id": "angostura", "maengde": 2, "enhed": "stænk" } ],
+    "trin": ["Læg sukkerknalden i glasset og dryp bitter på.", "Hæld cognac over.", "Fyld langsomt op med kold champagne."] },
+
+  { "id": "mimosa", "navn": "Mimosa", "beskrivelse": "Bobler og appelsin, halvt af hver.", "smag": ["frugtig", "frisk"], "styrke": "let", "svaerhed": 1, "glas": "Champagneglas", "farve": "#f7b733",
+    "ingredienser": [ { "id": "champagne", "maengde": 7.5, "enhed": "cl", "erstatning": ["prosecco"] }, { "id": "appelsinjuice", "maengde": 7.5, "enhed": "cl" } ],
+    "trin": ["Hæld kold appelsinjuice i glasset.", "Fyld langsomt op med champagne."] },
+
+  { "id": "hugo", "navn": "Hugo Spritz", "beskrivelse": "Hyldeblomst, mynte og bobler.", "smag": ["frisk", "soed"], "styrke": "let", "svaerhed": 1, "glas": "Stort vinglas", "farve": "#e6ecaa",
+    "ingredienser": [ { "id": "prosecco", "maengde": 10, "enhed": "cl" }, { "id": "hyldeblomstsaft", "maengde": 2, "enhed": "cl" }, { "id": "danskvand", "maengde": 4, "enhed": "cl" }, { "id": "mynte", "maengde": 4, "enhed": "blade", "valgfri": true }, { "id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true }, { "id": "isterninger" } ],
+    "trin": ["Fyld vinglasset med is og mynte.", "Hæld hyldeblomstsaft i.", "Top med prosecco og danskvand.", "Rør let."] },
+
+  { "id": "hvidvinsspritzer", "navn": "Hvidvinsspritzer", "beskrivelse": "Tør, let og kølig.", "smag": ["frisk"], "styrke": "let", "svaerhed": 1, "glas": "Vinglas", "farve": "#efeabc",
+    "ingredienser": [ { "id": "hvidvin", "maengde": 9, "enhed": "cl" }, { "id": "danskvand", "maengde": 6, "enhed": "cl" }, { "id": "citron", "maengde": 1, "enhed": "skive", "valgfri": true }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset halvt med is.", "Hæld hvidvin i.", "Top med danskvand."] },
+
+  { "id": "screwdriver", "navn": "Screwdriver", "beskrivelse": "Vodka og appelsinjuice.", "smag": ["frugtig", "soed"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#f59e1b",
+    "ingredienser": [ { "id": "vodka", "maengde": 5, "enhed": "cl" }, { "id": "appelsinjuice", "maengde": 10, "enhed": "cl" }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld vodka i.", "Fyld op med appelsinjuice og rør."] },
+
+  { "id": "tequila-sunrise", "navn": "Tequila Sunrise", "beskrivelse": "Sød appelsin med rød bund.", "smag": ["frugtig", "soed"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#f4622a",
+    "ingredienser": [ { "id": "tequila", "maengde": 4.5, "enhed": "cl" }, { "id": "appelsinjuice", "maengde": 9, "enhed": "cl" }, { "id": "grenadine", "maengde": 1.5, "enhed": "cl" }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld tequila og juice i og rør.", "Hæld grenadine langsomt ned langs siden. Rør ikke bagefter."] },
+
+  { "id": "sea-breeze", "navn": "Sea Breeze", "beskrivelse": "Let og frisk med tranebær.", "smag": ["frugtig", "frisk"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#e2566a",
+    "ingredienser": [ { "id": "vodka", "maengde": 4, "enhed": "cl" }, { "id": "tranebaerjuice", "maengde": 12, "enhed": "cl" }, { "id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld vodka i.", "Fyld op med tranebærjuice og rør."] },
+
+  { "id": "gin-fizz", "navn": "Gin Fizz", "beskrivelse": "Citron, gin og bobler.", "smag": ["syrlig", "frisk"], "styrke": "mellem", "svaerhed": 3, "glas": "Highballglas", "farve": "#eef0c8",
+    "ingredienser": [ { "id": "gin", "maengde": 4.5, "enhed": "cl" }, { "id": "citronsaft", "maengde": 3, "enhed": "cl", "erstatning": ["citron"] }, { "id": "sukkersirup", "maengde": 1, "enhed": "cl" }, { "id": "danskvand", "maengde": 8, "enhed": "cl" }, { "id": "isterninger" } ],
+    "trin": ["Ryst gin, citronsaft og sirup med is.", "Si over i et glas uden is.", "Top med danskvand."] },
+
+  { "id": "baileys-on-ice", "navn": "Baileys on Ice", "beskrivelse": "Sød og cremet, helt uden besvær.", "smag": ["cremet", "soed"], "styrke": "let", "svaerhed": 1, "glas": "Lavt glas", "farve": "#c8a071",
+    "ingredienser": [ { "id": "baileys", "maengde": 5, "enhed": "cl" }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld Baileys over."] },
+
+  { "id": "malibu-ananas", "navn": "Malibu & Ananas", "beskrivelse": "Kokos og ananas, sød og solrig.", "smag": ["soed", "frugtig"], "styrke": "let", "svaerhed": 1, "glas": "Highballglas", "farve": "#f6dc6a",
+    "ingredienser": [ { "id": "malibu", "maengde": 4, "enhed": "cl" }, { "id": "ananasjuice", "maengde": 12, "enhed": "cl" }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld Malibu i.", "Fyld op med ananasjuice og rør."] },
+
+  { "id": "malibu-sunset", "navn": "Malibu Sunset", "beskrivelse": "Kokos og ananas med rød bund.", "smag": ["soed", "frugtig"], "styrke": "let", "svaerhed": 1, "glas": "Highballglas", "farve": "#f4872e",
+    "ingredienser": [ { "id": "malibu", "maengde": 4, "enhed": "cl" }, { "id": "ananasjuice", "maengde": 10, "enhed": "cl", "erstatning": ["appelsinjuice"] }, { "id": "grenadine", "maengde": 1.5, "enhed": "cl" }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld Malibu og juice i og rør.", "Hæld grenadine langsomt ned langs siden. Rør ikke bagefter."] },
+
+  { "id": "spiced-ginger", "navn": "Spiced & Ginger", "beskrivelse": "Vanilje, krydderi og ingefær.", "smag": ["krydret", "soed"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#c98a3a",
+    "ingredienser": [ { "id": "krydret-rom", "maengde": 4, "enhed": "cl" }, { "id": "ginger-beer", "maengde": 12, "enhed": "cl", "erstatning": ["ginger-ale", "cola"] }, { "id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld rommen i.", "Fyld op og rør én gang.", "Pynt med lime."] },
+
+  { "id": "pink-gin-tonic", "navn": "Pink Gin & Tonic", "beskrivelse": "Bær og bitterhed i lyserødt.", "smag": ["frugtig", "frisk"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#f09ab0",
+    "ingredienser": [ { "id": "pink-gin", "maengde": 4, "enhed": "cl" }, { "id": "tonic", "maengde": 12, "enhed": "cl" }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld gin i.", "Top med tonic og rør forsigtigt."] },
+
+  { "id": "limoncello-spritz", "navn": "Limoncello Spritz", "beskrivelse": "Citron og bobler, sød og frisk.", "smag": ["frisk", "soed"], "styrke": "let", "svaerhed": 1, "glas": "Stort vinglas", "farve": "#f4e36a",
+    "ingredienser": [ { "id": "prosecco", "maengde": 9, "enhed": "cl" }, { "id": "limoncello", "maengde": 6, "enhed": "cl" }, { "id": "danskvand", "maengde": 3, "enhed": "cl" }, { "id": "isterninger" } ],
+    "trin": ["Fyld vinglasset med is.", "Hæld prosecco og limoncello i.", "Tilsæt et skvæt danskvand og rør let."] },
+
+  { "id": "southern-lemonade", "navn": "Southern Lemonade", "beskrivelse": "Sød fersken og krydderi med sportsvand.", "smag": ["soed", "frugtig"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#e9a84a",
+    "ingredienser": [ { "id": "southern-comfort", "maengde": 4, "enhed": "cl" }, { "id": "citronvand", "maengde": 12, "enhed": "cl" }, { "id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld Southern Comfort i.", "Fyld op med sportsvand og rør én gang."] },
+
+  { "id": "jaeger-mule", "navn": "Jäger Mule", "beskrivelse": "Urter, ingefær og lime.", "smag": ["krydret", "bitter"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#8a5a22",
+    "ingredienser": [ { "id": "jaegermeister", "maengde": 4, "enhed": "cl" }, { "id": "ginger-beer", "maengde": 12, "enhed": "cl" }, { "id": "limesaft", "maengde": 1, "enhed": "cl", "erstatning": ["lime"] }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld Jägermeister og limesaft i.", "Top med ginger beer og rør én gang."] },
+
+  { "id": "licor-43-orange", "navn": "43 & Appelsin", "beskrivelse": "Vanilje og appelsin.", "smag": ["soed", "frugtig"], "styrke": "let", "svaerhed": 1, "glas": "Highballglas", "farve": "#f7a92c",
+    "ingredienser": [ { "id": "licor-43", "maengde": 4, "enhed": "cl" }, { "id": "appelsinjuice", "maengde": 12, "enhed": "cl" }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld Licor 43 i.", "Fyld op med appelsinjuice og rør."] },
+
+  { "id": "alkoholfri-gt", "navn": "Gin & Tonic uden alkohol", "beskrivelse": "Klassikeren, bare uden alkohol.", "smag": ["frisk", "bitter"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Highballglas", "farve": "#dfeee6",
+    "ingredienser": [ { "id": "alkoholfri-gin", "maengde": 4, "enhed": "cl" }, { "id": "tonic", "maengde": 12, "enhed": "cl" }, { "id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld alkoholfri gin i.", "Top med tonic og rør forsigtigt."] },
+
+  {"id": "soco-cola", "navn": "Southern & Cola", "beskrivelse": "Sød cola med fersken og krydderi.", "smag": ["soed"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#5a2e17", "ingredienser": [{"id": "southern-comfort", "maengde": 4, "enhed": "cl"}, {"id": "cola", "maengde": 12, "enhed": "cl"}, {"id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld Southern Comfort i.", "Fyld op med cola og rør én gang."]},
+
+  {"id": "soco-ginger", "navn": "Southern & Ginger", "beskrivelse": "Krydret, sød og frisk.", "smag": ["soed", "krydret"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#e0a638", "ingredienser": [{"id": "southern-comfort", "maengde": 4, "enhed": "cl"}, {"id": "ginger-ale", "maengde": 12, "enhed": "cl", "erstatning": ["ginger-beer"]}, {"id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld Southern Comfort i.", "Fyld op med ginger ale og rør én gang."]},
+
+  {"id": "alabama-slammer", "navn": "Alabama Slammer", "beskrivelse": "Sød og frugtig festklassiker.", "smag": ["soed", "frugtig"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#f59e1b", "ingredienser": [{"id": "southern-comfort", "maengde": 3, "enhed": "cl"}, {"id": "amaretto", "maengde": 3, "enhed": "cl"}, {"id": "appelsinjuice", "maengde": 6, "enhed": "cl"}, {"id": "grenadine", "maengde": 1, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld Southern Comfort, amaretto og juice i og rør.", "Dryp grenadine ned gennem drinken."]},
+
+  {"id": "scarlett-ohara", "navn": "Scarlett O'Hara", "beskrivelse": "Rød, frisk og syrlig med tranebær.", "smag": ["frugtig", "syrlig"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#c8324a", "ingredienser": [{"id": "southern-comfort", "maengde": 4, "enhed": "cl"}, {"id": "tranebaerjuice", "maengde": 9, "enhed": "cl"}, {"id": "limesaft", "maengde": 1, "enhed": "cl", "erstatning": ["lime"]}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld det hele i.", "Rør godt."]},
+
+  {"id": "soco-sour", "navn": "Southern Sour", "beskrivelse": "Blød og syrlig sour.", "smag": ["syrlig", "soed"], "styrke": "mellem", "svaerhed": 3, "glas": "Lavt glas", "farve": "#e0a638", "ingredienser": [{"id": "southern-comfort", "maengde": 5, "enhed": "cl"}, {"id": "citronsaft", "maengde": 3, "enhed": "cl", "erstatning": ["citron"]}, {"id": "sukkersirup", "maengde": 1, "enhed": "cl", "valgfri": true}, {"id": "aeggehvide", "maengde": 2, "enhed": "cl", "valgfri": true}, {"id": "isterninger"}], "trin": ["Kom det hele i en shaker med is.", "Ryst i 15 sekunder.", "Si over i glasset."]},
+
+  {"id": "jaeger-tonic", "navn": "Jäger Tonic", "beskrivelse": "Urter og bitter tonic.", "smag": ["bitter", "frisk"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#e0a638", "ingredienser": [{"id": "jaegermeister", "maengde": 4, "enhed": "cl"}, {"id": "tonic", "maengde": 12, "enhed": "cl"}, {"id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld Jägermeister i.", "Fyld op med tonic og rør én gang."]},
+
+  {"id": "jaeger-orange", "navn": "Jäger & Appelsin", "beskrivelse": "Urter mødt af sød appelsin.", "smag": ["frugtig", "bitter"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#f59e1b", "ingredienser": [{"id": "jaegermeister", "maengde": 4, "enhed": "cl"}, {"id": "appelsinjuice", "maengde": 12, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld Jägermeister i.", "Fyld op med appelsinjuice og rør én gang."]},
+
+  {"id": "jaeger-ginger", "navn": "Jäger Ginger", "beskrivelse": "Blid ingefær og urter.", "smag": ["krydret", "soed"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#e0a638", "ingredienser": [{"id": "jaegermeister", "maengde": 4, "enhed": "cl"}, {"id": "ginger-ale", "maengde": 12, "enhed": "cl"}, {"id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld Jägermeister i.", "Fyld op med ginger ale og rør én gang."]},
+
+  {"id": "licor-43-maelk", "navn": "43 med mælk", "beskrivelse": "Blød vaniljedrink, næsten en dessert.", "smag": ["cremet", "soed"], "styrke": "let", "svaerhed": 1, "glas": "Lavt glas", "farve": "#c9a57a", "ingredienser": [{"id": "licor-43", "maengde": 4, "enhed": "cl"}, {"id": "maelk", "maengde": 8, "enhed": "cl", "erstatning": ["floede"]}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld Licor 43 i.", "Hæld mælken ovenpå og rør."]},
+
+  {"id": "carajillo", "navn": "Carajillo", "beskrivelse": "Espresso med vaniljelikør.", "smag": ["bitter", "soed"], "styrke": "mellem", "svaerhed": 3, "glas": "Lavt glas", "farve": "#3f2416", "ingredienser": [{"id": "licor-43", "maengde": 5, "enhed": "cl"}, {"id": "espresso", "maengde": 3, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Bryg espresso og lad den køle et øjeblik.", "Ryst hårdt med likør og is.", "Si over i et glas med frisk is."]},
+
+  {"id": "licor-43-sour", "navn": "43 Sour", "beskrivelse": "Vanilje og citron.", "smag": ["syrlig", "soed"], "styrke": "let", "svaerhed": 3, "glas": "Lavt glas", "farve": "#e0a638", "ingredienser": [{"id": "licor-43", "maengde": 5, "enhed": "cl"}, {"id": "citronsaft", "maengde": 3, "enhed": "cl", "erstatning": ["citron"]}, {"id": "aeggehvide", "maengde": 2, "enhed": "cl", "valgfri": true}, {"id": "isterninger"}], "trin": ["Kom det hele i en shaker med is.", "Ryst i 15 sekunder.", "Si over i glasset."]},
+
+  {"id": "licor-43-ginger", "navn": "43 & Ginger", "beskrivelse": "Vanilje og ingefær.", "smag": ["soed", "krydret"], "styrke": "let", "svaerhed": 1, "glas": "Highballglas", "farve": "#e0a638", "ingredienser": [{"id": "licor-43", "maengde": 4, "enhed": "cl"}, {"id": "ginger-ale", "maengde": 12, "enhed": "cl", "erstatning": ["ginger-beer"]}, {"id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld Licor 43 i.", "Fyld op med ginger ale og rør én gang."]},
+
+  {"id": "limoncello-tonic", "navn": "Limoncello Tonic", "beskrivelse": "Citron med et bittert bid.", "smag": ["frisk", "bitter"], "styrke": "let", "svaerhed": 1, "glas": "Highballglas", "farve": "#e9efc0", "ingredienser": [{"id": "limoncello", "maengde": 5, "enhed": "cl"}, {"id": "tonic", "maengde": 12, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld limoncello i.", "Fyld op med tonic og rør én gang."]},
+
+  {"id": "limoncello-lemonade", "navn": "Limoncello Lemonade", "beskrivelse": "Sød sommerdrink med citron.", "smag": ["soed", "frisk"], "styrke": "let", "svaerhed": 1, "glas": "Highballglas", "farve": "#e9efc0", "ingredienser": [{"id": "limoncello", "maengde": 4, "enhed": "cl"}, {"id": "citronvand", "maengde": 12, "enhed": "cl"}, {"id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld limoncello i.", "Fyld op med sportsvand og rør én gang."]},
+
+  {"id": "limoncello-mojito", "navn": "Limoncello Mojito", "beskrivelse": "Mynte, lime og citronlikør.", "smag": ["frisk", "syrlig"], "styrke": "mellem", "svaerhed": 3, "glas": "Highballglas", "farve": "#cfe8b0", "ingredienser": [{"id": "limoncello", "maengde": 5, "enhed": "cl"}, {"id": "limesaft", "maengde": 2, "enhed": "cl", "erstatning": ["lime"]}, {"id": "mynte", "maengde": 6, "enhed": "blade"}, {"id": "danskvand", "maengde": 8, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Tryk let på mynten i glasset med limesaften.", "Fyld med is og hæld limoncello i.", "Top med danskvand og rør nedefra."]},
+
+  {"id": "malibu-cola", "navn": "Malibu & Cola", "beskrivelse": "Kokos og cola.", "smag": ["soed"], "styrke": "let", "svaerhed": 1, "glas": "Highballglas", "farve": "#5a2e17", "ingredienser": [{"id": "malibu", "maengde": 4, "enhed": "cl"}, {"id": "cola", "maengde": 12, "enhed": "cl"}, {"id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld Malibu i.", "Fyld op med cola og rør én gang."]},
+
+  {"id": "malibu-colada", "navn": "Malibu Colada", "beskrivelse": "Kokos, ananas og fløde.", "smag": ["cremet", "frugtig"], "styrke": "let", "svaerhed": 3, "glas": "Highballglas", "farve": "#e9efc0", "ingredienser": [{"id": "malibu", "maengde": 5, "enhed": "cl"}, {"id": "ananasjuice", "maengde": 10, "enhed": "cl"}, {"id": "floede", "maengde": 3, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Kom det hele i en shaker med is.", "Ryst i 15 sekunder.", "Si over i glasset."]},
+
+  {"id": "malibu-bay-breeze", "navn": "Malibu Bay Breeze", "beskrivelse": "Kokos, ananas og tranebær.", "smag": ["frugtig", "frisk"], "styrke": "let", "svaerhed": 1, "glas": "Highballglas", "farve": "#c8324a", "ingredienser": [{"id": "malibu", "maengde": 4, "enhed": "cl"}, {"id": "ananasjuice", "maengde": 8, "enhed": "cl"}, {"id": "tranebaerjuice", "maengde": 4, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld det hele i.", "Rør let."]},
+
+  {"id": "bahama-mama", "navn": "Bahama Mama", "beskrivelse": "Tropisk med to slags rom.", "smag": ["frugtig", "soed"], "styrke": "mellem", "svaerhed": 3, "glas": "Highballglas", "farve": "#f59e1b", "ingredienser": [{"id": "malibu", "maengde": 3, "enhed": "cl"}, {"id": "moerk-rom", "maengde": 3, "enhed": "cl"}, {"id": "appelsinjuice", "maengde": 6, "enhed": "cl"}, {"id": "ananasjuice", "maengde": 6, "enhed": "cl"}, {"id": "grenadine", "maengde": 1, "enhed": "cl", "valgfri": true}, {"id": "isterninger"}], "trin": ["Kom det hele i en shaker med is.", "Ryst i 15 sekunder.", "Si over i glasset."]},
+
+  {"id": "spiced-cola", "navn": "Spiced & Cola", "beskrivelse": "Cola med vanilje og krydderi.", "smag": ["soed", "krydret"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#5a2e17", "ingredienser": [{"id": "krydret-rom", "maengde": 4, "enhed": "cl"}, {"id": "cola", "maengde": 12, "enhed": "cl"}, {"id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld rommen i.", "Fyld op med cola og rør én gang."]},
+
+  {"id": "spiced-apple", "navn": "Spiced Apple", "beskrivelse": "Æblemost og krydret rom.", "smag": ["frugtig", "krydret"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#e0a638", "ingredienser": [{"id": "krydret-rom", "maengde": 4, "enhed": "cl"}, {"id": "aeblejuice", "maengde": 12, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld rommen i.", "Fyld op med æblemost og rør én gang."]},
+
+  {"id": "spiced-mojito", "navn": "Spiced Mojito", "beskrivelse": "Mojito med varme krydderier.", "smag": ["frisk", "krydret"], "styrke": "mellem", "svaerhed": 3, "glas": "Highballglas", "farve": "#e0a638", "ingredienser": [{"id": "krydret-rom", "maengde": 4.5, "enhed": "cl"}, {"id": "limesaft", "maengde": 2, "enhed": "cl", "erstatning": ["lime"]}, {"id": "roersukker", "maengde": 2, "enhed": "tsk", "erstatning": ["sukkersirup"]}, {"id": "mynte", "maengde": 6, "enhed": "blade"}, {"id": "danskvand", "maengde": 6, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Tryk let på mynte, sukker og limesaft i glasset.", "Fyld med is og hæld rom i.", "Top med danskvand og rør nedefra."]},
+
+  {"id": "pink-gin-lemonade", "navn": "Pink Gin Lemonade", "beskrivelse": "Bær og sportsvand.", "smag": ["frugtig", "soed"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#f09ab0", "ingredienser": [{"id": "pink-gin", "maengde": 4, "enhed": "cl"}, {"id": "citronvand", "maengde": 12, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld gin i.", "Fyld op med sportsvand og rør én gang."]},
+
+  {"id": "pink-gin-spritz", "navn": "Pink Gin Spritz", "beskrivelse": "Let, lyserød og boblende.", "smag": ["frugtig", "frisk"], "styrke": "let", "svaerhed": 1, "glas": "Stort vinglas", "farve": "#f09ab0", "ingredienser": [{"id": "pink-gin", "maengde": 4, "enhed": "cl"}, {"id": "prosecco", "maengde": 8, "enhed": "cl"}, {"id": "danskvand", "maengde": 4, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld vinglasset med is.", "Hæld gin og prosecco i.", "Top med danskvand og rør let."]},
+
+  {"id": "pink-gin-ginger", "navn": "Pink Gin & Ginger", "beskrivelse": "Bær og ingefær.", "smag": ["frugtig", "krydret"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#f09ab0", "ingredienser": [{"id": "pink-gin", "maengde": 4, "enhed": "cl"}, {"id": "ginger-ale", "maengde": 12, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld gin i.", "Fyld op med ginger ale og rør én gang."]},
+
+  {"id": "tom-collins", "navn": "Tom Collins", "beskrivelse": "Høj, frisk citronklassiker.", "smag": ["frisk", "syrlig"], "styrke": "mellem", "svaerhed": 2, "glas": "Highballglas", "farve": "#e9efc0", "ingredienser": [{"id": "gin", "maengde": 4.5, "enhed": "cl"}, {"id": "citronsaft", "maengde": 3, "enhed": "cl", "erstatning": ["citron"]}, {"id": "sukkersirup", "maengde": 1.5, "enhed": "cl"}, {"id": "danskvand", "maengde": 6, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld gin, citronsaft og sirup i og rør.", "Top med danskvand."]},
+
+  {"id": "gimlet", "navn": "Gimlet", "beskrivelse": "Gin og lime, skarp og ren.", "smag": ["syrlig"], "styrke": "staerk", "svaerhed": 3, "glas": "Cocktailglas", "farve": "#e9efc0", "ingredienser": [{"id": "gin", "maengde": 6, "enhed": "cl"}, {"id": "limesaft", "maengde": 2, "enhed": "cl", "erstatning": ["lime"]}, {"id": "sukkersirup", "maengde": 1.5, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Kom det hele i en shaker med is.", "Ryst i 15 sekunder.", "Si over i glasset."]},
+
+  {"id": "french-75", "navn": "French 75", "beskrivelse": "Gin og citron toppet med champagne.", "smag": ["syrlig", "frisk"], "styrke": "staerk", "svaerhed": 3, "glas": "Champagneglas", "farve": "#e9efc0", "ingredienser": [{"id": "gin", "maengde": 3, "enhed": "cl"}, {"id": "citronsaft", "maengde": 1.5, "enhed": "cl", "erstatning": ["citron"]}, {"id": "sukkersirup", "maengde": 1, "enhed": "cl"}, {"id": "champagne", "maengde": 6, "enhed": "cl", "erstatning": ["prosecco"]}, {"id": "isterninger"}], "trin": ["Ryst gin, citronsaft og sirup med is.", "Si over i champagneglasset.", "Top langsomt med champagne."]},
+
+  {"id": "dry-martini", "navn": "Dry Martini", "beskrivelse": "Den tørre klassiker.", "smag": ["bitter"], "styrke": "staerk", "svaerhed": 2, "glas": "Cocktailglas", "farve": "#dfeee6", "ingredienser": [{"id": "gin", "maengde": 6, "enhed": "cl"}, {"id": "toer-vermouth", "maengde": 1, "enhed": "cl"}, {"id": "citron", "maengde": 1, "enhed": "skræl", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld et stort glas med is.", "Hæld gin og vermouth i og rør i 20 sekunder.", "Si over i et koldt cocktailglas."]},
+
+  {"id": "gin-hyldeblomst", "navn": "Gin & Hyldeblomst", "beskrivelse": "Blomstret og frisk.", "smag": ["frisk", "soed"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#e9efc0", "ingredienser": [{"id": "gin", "maengde": 4, "enhed": "cl"}, {"id": "hyldeblomstsaft", "maengde": 2, "enhed": "cl"}, {"id": "danskvand", "maengde": 12, "enhed": "cl"}, {"id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld gin og saft i.", "Fyld op med danskvand og rør én gang."]},
+
+  {"id": "vodka-tonic", "navn": "Vodka Tonic", "beskrivelse": "Enkel og tør.", "smag": ["frisk", "bitter"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#dfeee6", "ingredienser": [{"id": "vodka", "maengde": 4, "enhed": "cl"}, {"id": "tonic", "maengde": 12, "enhed": "cl"}, {"id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld vodka i.", "Fyld op med tonic og rør én gang."]},
+
+  {"id": "bloody-mary", "navn": "Bloody Mary", "beskrivelse": "Krydret tomatdrink med vodka.", "smag": ["krydret"], "styrke": "mellem", "svaerhed": 2, "glas": "Highballglas", "farve": "#c8324a", "ingredienser": [{"id": "vodka", "maengde": 4.5, "enhed": "cl"}, {"id": "tomatjuice", "maengde": 9, "enhed": "cl"}, {"id": "citronsaft", "maengde": 1.5, "enhed": "cl", "erstatning": ["citron"]}, {"id": "tabasco", "maengde": 2, "enhed": "stænk"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld vodka, tomatjuice og citronsaft i.", "Tilsæt tabasco, salt og peber og rør godt."]},
+
+  {"id": "black-russian", "navn": "Black Russian", "beskrivelse": "Vodka og kaffelikør.", "smag": ["bitter", "soed"], "styrke": "staerk", "svaerhed": 1, "glas": "Lavt glas", "farve": "#3f2416", "ingredienser": [{"id": "vodka", "maengde": 5, "enhed": "cl"}, {"id": "kaffelikoer", "maengde": 2, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld vodka og likør i.", "Rør roligt."]},
+
+  {"id": "whisky-cola", "navn": "Whisky & Cola", "beskrivelse": "Den kendte.", "smag": ["soed"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#5a2e17", "ingredienser": [{"id": "whisky", "maengde": 4, "enhed": "cl"}, {"id": "cola", "maengde": 12, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld whisky i.", "Fyld op med cola og rør én gang."]},
+
+  {"id": "whisky-ginger", "navn": "Whisky & Ginger", "beskrivelse": "Whiskey med ingefærbrus.", "smag": ["krydret", "frisk"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#e0a638", "ingredienser": [{"id": "irsk-whiskey", "maengde": 4, "enhed": "cl", "erstatning": ["whisky"]}, {"id": "ginger-ale", "maengde": 12, "enhed": "cl", "erstatning": ["ginger-beer"]}, {"id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld whiskey i.", "Fyld op med ginger ale og rør én gang."]},
+
+  {"id": "manhattan", "navn": "Manhattan", "beskrivelse": "Whisky og sød vermouth.", "smag": ["bitter", "soed"], "styrke": "staerk", "svaerhed": 2, "glas": "Cocktailglas", "farve": "#c8324a", "ingredienser": [{"id": "whisky", "maengde": 5, "enhed": "cl"}, {"id": "soed-vermouth", "maengde": 2, "enhed": "cl"}, {"id": "angostura", "maengde": 1, "enhed": "stænk"}, {"id": "isterninger"}], "trin": ["Fyld et stort glas med is.", "Hæld det hele i og rør i 20 sekunder.", "Si over i et koldt cocktailglas."]},
+
+  {"id": "godfather", "navn": "Godfather", "beskrivelse": "Whisky rundet af med amaretto.", "smag": ["soed"], "styrke": "staerk", "svaerhed": 1, "glas": "Lavt glas", "farve": "#e0a638", "ingredienser": [{"id": "whisky", "maengde": 3.5, "enhed": "cl"}, {"id": "amaretto", "maengde": 3.5, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld det hele i.", "Rør roligt i cirka 20 sekunder."]},
+
+  {"id": "mint-julep", "navn": "Mint Julep", "beskrivelse": "Bourbon, mynte og masser af is.", "smag": ["frisk", "soed"], "styrke": "staerk", "svaerhed": 3, "glas": "Lavt glas", "farve": "#e0a638", "ingredienser": [{"id": "whisky", "maengde": 6, "enhed": "cl"}, {"id": "sukkersirup", "maengde": 1.5, "enhed": "cl"}, {"id": "mynte", "maengde": 8, "enhed": "blade"}, {"id": "isterninger"}], "trin": ["Tryk let på mynten med sirup i glasset.", "Fyld med knust is.", "Hæld whisky i og rør, til glasset dugger."]},
+
+  {"id": "tequila-tonic", "navn": "Tequila Tonic", "beskrivelse": "Frisk og tør.", "smag": ["frisk", "bitter"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#dfeee6", "ingredienser": [{"id": "tequila", "maengde": 4, "enhed": "cl"}, {"id": "tonic", "maengde": 12, "enhed": "cl"}, {"id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld tequila i.", "Fyld op med tonic og rør én gang."]},
+
+  {"id": "mexican-mule", "navn": "Mexican Mule", "beskrivelse": "Tequila, ingefær og lime.", "smag": ["krydret", "frisk"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#e9efc0", "ingredienser": [{"id": "tequila", "maengde": 4.5, "enhed": "cl"}, {"id": "limesaft", "maengde": 1, "enhed": "cl", "erstatning": ["lime"]}, {"id": "ginger-beer", "maengde": 12, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld tequila og limesaft i.", "Fyld op med ginger beer og rør én gang."]},
+
+  {"id": "el-diablo", "navn": "El Diablo", "beskrivelse": "Tequila, solbær og ingefær.", "smag": ["frugtig", "krydret"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#c8324a", "ingredienser": [{"id": "tequila", "maengde": 4.5, "enhed": "cl"}, {"id": "creme-de-cassis", "maengde": 1.5, "enhed": "cl"}, {"id": "limesaft", "maengde": 1.5, "enhed": "cl", "erstatning": ["lime"]}, {"id": "ginger-beer", "maengde": 9, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld tequila, cassis og limesaft i.", "Top med ginger beer og rør én gang."]},
+
+  {"id": "sidecar", "navn": "Sidecar", "beskrivelse": "Cognac, appelsin og citron.", "smag": ["syrlig"], "styrke": "staerk", "svaerhed": 3, "glas": "Cocktailglas", "farve": "#e0a638", "ingredienser": [{"id": "cognac", "maengde": 5, "enhed": "cl"}, {"id": "triple-sec", "maengde": 2, "enhed": "cl"}, {"id": "citronsaft", "maengde": 2, "enhed": "cl", "erstatning": ["citron"]}, {"id": "isterninger"}], "trin": ["Kom det hele i en shaker med is.", "Ryst i 15 sekunder.", "Si over i glasset."]},
+
+  {"id": "cognac-tonic", "navn": "Cognac Tonic", "beskrivelse": "Let og elegant.", "smag": ["frisk", "bitter"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#e0a638", "ingredienser": [{"id": "cognac", "maengde": 4, "enhed": "cl"}, {"id": "tonic", "maengde": 12, "enhed": "cl"}, {"id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld cognac i.", "Fyld op med tonic og rør én gang."]},
+
+  {"id": "amaretto-orange", "navn": "Amaretto & Appelsin", "beskrivelse": "Mandel og appelsin.", "smag": ["soed", "frugtig"], "styrke": "let", "svaerhed": 1, "glas": "Highballglas", "farve": "#f59e1b", "ingredienser": [{"id": "amaretto", "maengde": 4, "enhed": "cl"}, {"id": "appelsinjuice", "maengde": 12, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld amaretto i.", "Fyld op med appelsinjuice og rør én gang."]},
+
+  {"id": "amaretto-cola", "navn": "Amaretto & Cola", "beskrivelse": "Sød med mandelsmag.", "smag": ["soed"], "styrke": "let", "svaerhed": 1, "glas": "Highballglas", "farve": "#5a2e17", "ingredienser": [{"id": "amaretto", "maengde": 4, "enhed": "cl"}, {"id": "cola", "maengde": 12, "enhed": "cl"}, {"id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld amaretto i.", "Fyld op med cola og rør én gang."]},
+
+  {"id": "baileys-kaffe", "navn": "Baileys Kaffe", "beskrivelse": "Varm kaffe med Baileys.", "smag": ["cremet", "soed"], "styrke": "let", "svaerhed": 1, "glas": "Glas med hank", "farve": "#c9a57a", "ingredienser": [{"id": "baileys", "maengde": 4, "enhed": "cl"}, {"id": "kaffe", "maengde": 12, "enhed": "cl"}], "trin": ["Varm glasset med kogende vand og hæld det ud.", "Hæld varm kaffe i.", "Tilsæt Baileys og rør."]},
+
+  {"id": "mudslide", "navn": "Mudslide", "beskrivelse": "Kaffe, fløde og vodka.", "smag": ["cremet", "soed"], "styrke": "mellem", "svaerhed": 3, "glas": "Lavt glas", "farve": "#c9a57a", "ingredienser": [{"id": "vodka", "maengde": 3, "enhed": "cl"}, {"id": "kaffelikoer", "maengde": 3, "enhed": "cl"}, {"id": "baileys", "maengde": 3, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Kom det hele i en shaker med is.", "Ryst i 15 sekunder.", "Si over i glasset."]},
+
+  {"id": "kahlua-maelk", "navn": "Kahlúa & Mælk", "beskrivelse": "Mild kaffedrink.", "smag": ["cremet", "soed"], "styrke": "let", "svaerhed": 1, "glas": "Lavt glas", "farve": "#c9a57a", "ingredienser": [{"id": "kaffelikoer", "maengde": 4, "enhed": "cl"}, {"id": "maelk", "maengde": 10, "enhed": "cl", "erstatning": ["floede"]}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld likøren i.", "Hæld mælken ovenpå og rør."]},
+
+  {"id": "baileys-maelk", "navn": "Baileys & Mælk", "beskrivelse": "Blød og sød.", "smag": ["cremet", "soed"], "styrke": "let", "svaerhed": 1, "glas": "Highballglas", "farve": "#c9a57a", "ingredienser": [{"id": "baileys", "maengde": 5, "enhed": "cl"}, {"id": "maelk", "maengde": 8, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld Baileys i.", "Fyld op med mælk og rør én gang."]},
+
+  {"id": "garibaldi", "navn": "Garibaldi", "beskrivelse": "Campari og appelsin.", "smag": ["bitter", "frugtig"], "styrke": "let", "svaerhed": 1, "glas": "Highballglas", "farve": "#f59e1b", "ingredienser": [{"id": "campari", "maengde": 4, "enhed": "cl"}, {"id": "appelsinjuice", "maengde": 12, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld Campari i.", "Fyld op med appelsinjuice og rør én gang."]},
+
+  {"id": "campari-soda", "navn": "Campari Soda", "beskrivelse": "Bitter aperitif.", "smag": ["bitter", "frisk"], "styrke": "let", "svaerhed": 1, "glas": "Highballglas", "farve": "#c8324a", "ingredienser": [{"id": "campari", "maengde": 4, "enhed": "cl"}, {"id": "danskvand", "maengde": 10, "enhed": "cl"}, {"id": "appelsin", "maengde": 1, "enhed": "skive", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld Campari i.", "Fyld op med danskvand og rør én gang."]},
+
+  {"id": "aperol-tonic", "navn": "Aperol Tonic", "beskrivelse": "Bittersød og boblende.", "smag": ["bitter", "frisk"], "styrke": "let", "svaerhed": 1, "glas": "Highballglas", "farve": "#f59e1b", "ingredienser": [{"id": "aperol", "maengde": 5, "enhed": "cl"}, {"id": "tonic", "maengde": 10, "enhed": "cl"}, {"id": "appelsin", "maengde": 1, "enhed": "skive", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld Aperol i.", "Fyld op med tonic og rør én gang."]},
+
+  {"id": "aperol-orange", "navn": "Aperol & Appelsin", "beskrivelse": "Frugtig aperitif.", "smag": ["frugtig", "bitter"], "styrke": "let", "svaerhed": 1, "glas": "Highballglas", "farve": "#f59e1b", "ingredienser": [{"id": "aperol", "maengde": 5, "enhed": "cl"}, {"id": "appelsinjuice", "maengde": 10, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld Aperol i.", "Fyld op med appelsinjuice og rør én gang."]},
+
+  {"id": "kir", "navn": "Kir", "beskrivelse": "Hvidvin med solbær.", "smag": ["frugtig", "soed"], "styrke": "let", "svaerhed": 1, "glas": "Vinglas", "farve": "#c8324a", "ingredienser": [{"id": "hvidvin", "maengde": 9, "enhed": "cl"}, {"id": "creme-de-cassis", "maengde": 1, "enhed": "cl"}], "trin": ["Hæld crème de cassis i glasset.", "Fyld op med kold hvidvin."]},
+
+  {"id": "vermouth-tonic", "navn": "Vermouth Tonic", "beskrivelse": "Let aperitif med urter.", "smag": ["bitter", "frisk"], "styrke": "let", "svaerhed": 1, "glas": "Highballglas", "farve": "#c8324a", "ingredienser": [{"id": "soed-vermouth", "maengde": 5, "enhed": "cl", "erstatning": ["toer-vermouth"]}, {"id": "tonic", "maengde": 10, "enhed": "cl"}, {"id": "appelsin", "maengde": 1, "enhed": "skive", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld vermouth i.", "Fyld op med tonic og rør én gang."]},
+
+  {"id": "cinderella", "navn": "Cinderella", "beskrivelse": "Tre slags juice, frisk og fyldig.", "smag": ["frugtig", "syrlig"], "styrke": "alkoholfri", "svaerhed": 3, "glas": "Highballglas", "farve": "#f59e1b", "ingredienser": [{"id": "appelsinjuice", "maengde": 6, "enhed": "cl"}, {"id": "ananasjuice", "maengde": 6, "enhed": "cl"}, {"id": "citronsaft", "maengde": 3, "enhed": "cl", "erstatning": ["citron"]}, {"id": "grenadine", "maengde": 1, "enhed": "cl", "valgfri": true}, {"id": "isterninger"}], "trin": ["Kom det hele i en shaker med is.", "Ryst i 15 sekunder.", "Si over i glasset."]},
+
+  {"id": "roy-rogers", "navn": "Roy Rogers", "beskrivelse": "Cola med grenadine.", "smag": ["soed"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Highballglas", "farve": "#5a2e17", "ingredienser": [{"id": "cola", "maengde": 15, "enhed": "cl"}, {"id": "grenadine", "maengde": 1.5, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld cola i.", "Tilsæt grenadine og rør én gang."]},
+
+  {"id": "alkoholfri-gin-fizz", "navn": "Alkoholfri Gin Fizz", "beskrivelse": "Citron og bobler.", "smag": ["syrlig", "frisk"], "styrke": "alkoholfri", "svaerhed": 3, "glas": "Highballglas", "farve": "#e9efc0", "ingredienser": [{"id": "alkoholfri-gin", "maengde": 4.5, "enhed": "cl"}, {"id": "citronsaft", "maengde": 3, "enhed": "cl", "erstatning": ["citron"]}, {"id": "sukkersirup", "maengde": 1, "enhed": "cl"}, {"id": "danskvand", "maengde": 8, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Ryst gin, citronsaft og sirup med is.", "Si over i glasset.", "Top med danskvand."]},
+
+  {"id": "alkoholfri-gin-hyld", "navn": "Alkoholfri Gin & Hyldeblomst", "beskrivelse": "Blomstret, uden alkohol.", "smag": ["frisk", "soed"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Highballglas", "farve": "#e9efc0", "ingredienser": [{"id": "alkoholfri-gin", "maengde": 4, "enhed": "cl"}, {"id": "hyldeblomstsaft", "maengde": 2, "enhed": "cl"}, {"id": "danskvand", "maengde": 12, "enhed": "cl"}, {"id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld gin og saft i.", "Fyld op med danskvand og rør én gang."]},
+
+  {"id": "rom-ananas", "navn": "Rom & Ananas", "beskrivelse": "Tropisk og enkel.", "smag": ["frugtig", "soed"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#e0a638", "ingredienser": [{"id": "lys-rom", "maengde": 4, "enhed": "cl"}, {"id": "ananasjuice", "maengde": 12, "enhed": "cl"}, {"id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld rommen i.", "Fyld op med ananasjuice og rør én gang."]},
+
+  {"id": "planters-punch", "navn": "Planter's Punch", "beskrivelse": "Mørk rom med frugt og citron.", "smag": ["frugtig", "syrlig"], "styrke": "mellem", "svaerhed": 3, "glas": "Highballglas", "farve": "#f59e1b", "ingredienser": [{"id": "moerk-rom", "maengde": 4.5, "enhed": "cl"}, {"id": "appelsinjuice", "maengde": 6, "enhed": "cl"}, {"id": "ananasjuice", "maengde": 6, "enhed": "cl"}, {"id": "citronsaft", "maengde": 2, "enhed": "cl", "erstatning": ["citron"]}, {"id": "grenadine", "maengde": 1, "enhed": "cl"}, {"id": "angostura", "maengde": 2, "enhed": "stænk", "valgfri": true}, {"id": "isterninger"}], "trin": ["Kom det hele i en shaker med is.", "Ryst i 15 sekunder.", "Si over i glasset."]},
+
+  {"id": "dark-apple", "navn": "Mørk Rom & Æble", "beskrivelse": "Rund og frugtig.", "smag": ["frugtig", "soed"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#e0a638", "ingredienser": [{"id": "moerk-rom", "maengde": 4, "enhed": "cl"}, {"id": "aeblejuice", "maengde": 12, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld rommen i.", "Fyld op med æblemost og rør én gang."]},
+
+  {"id": "irish-mule", "navn": "Irish Mule", "beskrivelse": "Whiskey, ingefær og lime.", "smag": ["krydret", "frisk"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#e0a638", "ingredienser": [{"id": "irsk-whiskey", "maengde": 4.5, "enhed": "cl"}, {"id": "limesaft", "maengde": 1, "enhed": "cl", "erstatning": ["lime"]}, {"id": "ginger-beer", "maengde": 12, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld whiskey og limesaft i.", "Fyld op med ginger beer og rør én gang."]},
+
+  {"id": "irish-apple", "navn": "Irish & Æble", "beskrivelse": "Blød whiskey med æblemost.", "smag": ["frugtig", "frisk"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#e0a638", "ingredienser": [{"id": "irsk-whiskey", "maengde": 4, "enhed": "cl"}, {"id": "aeblejuice", "maengde": 12, "enhed": "cl"}, {"id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld whiskey i.", "Fyld op med æblemost og rør én gang."]},
+
+  {"id": "white-lady", "navn": "White Lady", "beskrivelse": "Gin, appelsinlikør og citron.", "smag": ["syrlig"], "styrke": "staerk", "svaerhed": 3, "glas": "Cocktailglas", "farve": "#e9efc0", "ingredienser": [{"id": "gin", "maengde": 4, "enhed": "cl"}, {"id": "triple-sec", "maengde": 3, "enhed": "cl"}, {"id": "citronsaft", "maengde": 2, "enhed": "cl", "erstatning": ["citron"]}, {"id": "aeggehvide", "maengde": 2, "enhed": "cl", "valgfri": true}, {"id": "isterninger"}], "trin": ["Kom det hele i en shaker med is.", "Ryst i 15 sekunder.", "Si over i glasset."]},
+
+  {"id": "aperol-sour", "navn": "Aperol Sour", "beskrivelse": "Bittersød og syrlig.", "smag": ["bitter", "syrlig"], "styrke": "let", "svaerhed": 3, "glas": "Lavt glas", "farve": "#f59e1b", "ingredienser": [{"id": "aperol", "maengde": 6, "enhed": "cl"}, {"id": "citronsaft", "maengde": 3, "enhed": "cl", "erstatning": ["citron"]}, {"id": "sukkersirup", "maengde": 1, "enhed": "cl"}, {"id": "aeggehvide", "maengde": 2, "enhed": "cl", "valgfri": true}, {"id": "isterninger"}], "trin": ["Kom det hele i en shaker med is.", "Ryst i 15 sekunder.", "Si over i glasset."]},
+
+  {"id": "cassis-ginger", "navn": "Cassis & Ginger", "beskrivelse": "Solbær og ingefær.", "smag": ["frugtig", "krydret"], "styrke": "let", "svaerhed": 1, "glas": "Highballglas", "farve": "#c8324a", "ingredienser": [{"id": "creme-de-cassis", "maengde": 3, "enhed": "cl"}, {"id": "ginger-ale", "maengde": 12, "enhed": "cl", "erstatning": ["ginger-beer"]}, {"id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld crème de cassis i.", "Fyld op med ginger ale og rør én gang."]},
+
+  {"id": "vodka-appelsinvand", "navn": "Vodka Appelsin", "beskrivelse": "Vodka med appelsinsodavand.", "smag": ["soed", "frugtig"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#f59e1b", "ingredienser": [{"id": "vodka", "maengde": 4, "enhed": "cl"}, {"id": "appelsinvand", "maengde": 12, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld vodka i.", "Fyld op med appelsinvand og rør én gang."]},
+
+  {"id": "rom-appelsinvand", "navn": "Rom & Appelsinvand", "beskrivelse": "Sød og boblende.", "smag": ["soed", "frugtig"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#f4872e", "ingredienser": [{"id": "lys-rom", "maengde": 4, "enhed": "cl", "erstatning": ["moerk-rom"]}, {"id": "appelsinvand", "maengde": 12, "enhed": "cl"}, {"id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld rommen i.", "Fyld op med appelsinvand og rør én gang."]},
+
+  {"id": "appelsin-grenadine", "navn": "Rød Appelsin", "beskrivelse": "Appelsinbrus med grenadine.", "smag": ["soed", "frugtig"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Highballglas", "farve": "#e8654f", "ingredienser": [{"id": "appelsinvand", "maengde": 15, "enhed": "cl"}, {"id": "grenadine", "maengde": 1.5, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld grenadine i.", "Fyld op med appelsinvand og rør én gang."]},
+
+  {"id": "paloma", "navn": "Paloma", "beskrivelse": "Tequila, pink grape og lime.", "smag": ["frisk", "bitter"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#f2a3a0", "ingredienser": [{"id": "tequila", "maengde": 5, "enhed": "cl"}, {"id": "limesaft", "maengde": 1, "enhed": "cl", "erstatning": ["lime"]}, {"id": "grapevand", "maengde": 10, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld tequila og limesaft i.", "Fyld op med pink grape og rør én gang."]},
+
+  {"id": "gin-grape", "navn": "Gin & Pink Grape", "beskrivelse": "Frisk med pink grape.", "smag": ["frisk", "bitter"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#f6d6c0", "ingredienser": [{"id": "gin", "maengde": 4, "enhed": "cl"}, {"id": "grapevand", "maengde": 12, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld gin i.", "Fyld op med pink grape og rør én gang."]},
+
+  {"id": "grape-cooler", "navn": "Pink Grape Cooler", "beskrivelse": "Pink grape og tranebær.", "smag": ["syrlig", "bitter"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Highballglas", "farve": "#e2566a", "ingredienser": [{"id": "tranebaerjuice", "maengde": 5, "enhed": "cl"}, {"id": "grapevand", "maengde": 12, "enhed": "cl"}, {"id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld tranebærjuice i.", "Fyld op med pink grape og rør én gang."]},
+
+  {"id": "gin-lemon", "navn": "Gin & Lemon", "beskrivelse": "Gin med bitter lemon.", "smag": ["syrlig", "bitter"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#eef0c8", "ingredienser": [{"id": "gin", "maengde": 4, "enhed": "cl"}, {"id": "lemonvand", "maengde": 12, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld gin i.", "Fyld op med lemon og rør én gang."]},
+
+  {"id": "vodka-lemon", "navn": "Vodka Lemon", "beskrivelse": "Frisk og syrlig.", "smag": ["syrlig", "frisk"], "styrke": "mellem", "svaerhed": 1, "glas": "Highballglas", "farve": "#eef0c8", "ingredienser": [{"id": "vodka", "maengde": 4, "enhed": "cl"}, {"id": "lemonvand", "maengde": 12, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld vodka i.", "Fyld op med lemon og rør én gang."]},
+
+  {"id": "lemon-hyld", "navn": "Hyldeblomst Lemon", "beskrivelse": "Blomstret og syrlig.", "smag": ["syrlig", "frisk"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Highballglas", "farve": "#e6ecaa", "ingredienser": [{"id": "hyldeblomstsaft", "maengde": 2, "enhed": "cl"}, {"id": "lemonvand", "maengde": 14, "enhed": "cl"}, {"id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld saften i.", "Fyld op med lemon og rør én gang."]},
+
+  {"id": "mynte-sportsvand", "navn": "Mynte Sportsvand", "beskrivelse": "Mynte, lime og bobler.", "smag": ["frisk", "soed"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Highballglas", "farve": "#cfe8b0", "ingredienser": [{"id": "mynte", "maengde": 6, "enhed": "blade"}, {"id": "limesaft", "maengde": 1, "enhed": "cl", "erstatning": ["lime"]}, {"id": "citronvand", "maengde": 15, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld mynte og limesaft i.", "Fyld op med sportsvand og rør én gang."]},
+
+  {"id": "af-cuba-libre", "navn": "Cuba Libre uden alkohol", "beskrivelse": "Cola, lime og krydderi.", "smag": ["soed", "frisk"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Highballglas", "farve": "#5a2e17", "ingredienser": [{"id": "alkoholfri-rom", "maengde": 4, "enhed": "cl"}, {"id": "cola", "maengde": 12, "enhed": "cl"}, {"id": "limesaft", "maengde": 1, "enhed": "cl", "erstatning": ["lime"]}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld rom og limesaft i.", "Fyld op med cola og rør én gang."]},
+
+  {"id": "af-spiced-apple", "navn": "Spiced Apple uden alkohol", "beskrivelse": "Æblemost med varme krydderier.", "smag": ["soed", "frugtig"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Highballglas", "farve": "#d9a33c", "ingredienser": [{"id": "alkoholfri-rom", "maengde": 4, "enhed": "cl"}, {"id": "aeblejuice", "maengde": 12, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld rommen i.", "Fyld op med æblemost og rør én gang."]},
+
+  {"id": "af-spiced-sport", "navn": "Spiced Sport", "beskrivelse": "Krydret og frisk.", "smag": ["soed", "frisk"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Highballglas", "farve": "#e9d9a0", "ingredienser": [{"id": "alkoholfri-rom", "maengde": 4, "enhed": "cl"}, {"id": "citronvand", "maengde": 12, "enhed": "cl"}, {"id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld rommen i.", "Fyld op med sportsvand og rør én gang."]},
+
+  {"id": "af-spiced-appelsin", "navn": "Spiced Appelsin", "beskrivelse": "Sød appelsin og krydderi.", "smag": ["soed", "frugtig"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Highballglas", "farve": "#f4872e", "ingredienser": [{"id": "alkoholfri-rom", "maengde": 4, "enhed": "cl"}, {"id": "appelsinvand", "maengde": 12, "enhed": "cl", "erstatning": ["appelsinjuice"]}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld rommen i.", "Fyld op med appelsinvand og rør én gang."]},
+
+  {"id": "af-gin-sport", "navn": "Gin Sport uden alkohol", "beskrivelse": "Let og frisk.", "smag": ["frisk", "soed"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Highballglas", "farve": "#dfeee6", "ingredienser": [{"id": "alkoholfri-gin", "maengde": 4, "enhed": "cl"}, {"id": "citronvand", "maengde": 12, "enhed": "cl"}, {"id": "lime", "maengde": 1, "enhed": "båd", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld gin i.", "Fyld op med sportsvand og rør én gang."]},
+
+  {"id": "af-gin-appelsin", "navn": "Gin & Appelsin uden alkohol", "beskrivelse": "Frugtig og frisk.", "smag": ["frisk", "frugtig"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Highballglas", "farve": "#f7b733", "ingredienser": [{"id": "alkoholfri-gin", "maengde": 4, "enhed": "cl"}, {"id": "appelsinjuice", "maengde": 12, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld gin i.", "Fyld op med appelsinjuice og rør én gang."]},
+
+  {"id": "af-spritz", "navn": "Spritz uden alkohol", "beskrivelse": "Bittersød og boblende.", "smag": ["frisk", "soed"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Stort vinglas", "farve": "#f2792b", "ingredienser": [{"id": "alkoholfri-bobler", "maengde": 9, "enhed": "cl"}, {"id": "alkoholfri-aperitif", "maengde": 6, "enhed": "cl"}, {"id": "danskvand", "maengde": 3, "enhed": "cl"}, {"id": "appelsin", "maengde": 1, "enhed": "skive", "valgfri": true}, {"id": "isterninger"}], "trin": ["Fyld vinglasset med is.", "Hæld bobler og aperitif i.", "Tilsæt et skvæt danskvand og rør let."]},
+
+  {"id": "af-aperitif-sport", "navn": "Appelsin Fizz uden alkohol", "beskrivelse": "Sød, let bitter og frisk.", "smag": ["soed", "frisk"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Highballglas", "farve": "#f59e1b", "ingredienser": [{"id": "alkoholfri-aperitif", "maengde": 5, "enhed": "cl"}, {"id": "citronvand", "maengde": 10, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Fyld glasset med is.", "Hæld aperitif i.", "Fyld op med sportsvand og rør én gang."]},
+
+  {"id": "af-mimosa", "navn": "Mimosa uden alkohol", "beskrivelse": "Bobler og appelsin, halvt af hver.", "smag": ["frugtig", "frisk"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Champagneglas", "farve": "#f7b733", "ingredienser": [{"id": "alkoholfri-bobler", "maengde": 7.5, "enhed": "cl"}, {"id": "appelsinjuice", "maengde": 7.5, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Hæld is i glasset.", "Hæld appelsinjuice i.", "Fyld langsomt op med bobler."]},
+
+  {"id": "af-rosa-bobler", "navn": "Rosa Bobler", "beskrivelse": "Festlige røde bobler.", "smag": ["soed", "frisk"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Champagneglas", "farve": "#e8654f", "ingredienser": [{"id": "alkoholfri-bobler", "maengde": 12, "enhed": "cl"}, {"id": "grenadine", "maengde": 1, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Hæld is i glasset.", "Hæld grenadine i.", "Fyld langsomt op med bobler."]},
+
+  {"id": "af-hyld-bobler", "navn": "Hyldeblomstbobler", "beskrivelse": "Blomstret og festlig.", "smag": ["soed", "frisk"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Champagneglas", "farve": "#e6ecaa", "ingredienser": [{"id": "alkoholfri-bobler", "maengde": 12, "enhed": "cl"}, {"id": "hyldeblomstsaft", "maengde": 2, "enhed": "cl"}, {"id": "isterninger"}], "trin": ["Hæld is i glasset.", "Hæld hyldeblomstsaft i.", "Fyld langsomt op med bobler."]},
+
+  { "id": "virgin-mojito", "navn": "Virgin Mojito", "beskrivelse": "Mynte og lime med bobler.", "smag": ["frisk", "syrlig"], "styrke": "alkoholfri", "svaerhed": 3, "glas": "Highballglas", "farve": "#cfe8b0",
+    "ingredienser": [ { "id": "limesaft", "maengde": 2, "enhed": "cl", "erstatning": ["lime"] }, { "id": "roersukker", "maengde": 2, "enhed": "tsk", "erstatning": ["sukkersirup"] }, { "id": "mynte", "maengde": 8, "enhed": "blade" }, { "id": "danskvand", "maengde": 12, "enhed": "cl" }, { "id": "isterninger" } ],
+    "trin": ["Kom mynte, sukker og limesaft i glasset.", "Tryk let på mynten med en mudler.", "Fyld med is, top med danskvand og rør nedefra."] },
+
+  { "id": "shirley-temple", "navn": "Shirley Temple", "beskrivelse": "Sød, rød og boblende.", "smag": ["soed", "frugtig"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Highballglas", "farve": "#e8654f",
+    "ingredienser": [ { "id": "ginger-ale", "maengde": 15, "enhed": "cl", "erstatning": ["citronvand"] }, { "id": "grenadine", "maengde": 1.5, "enhed": "cl" }, { "id": "appelsin", "maengde": 1, "enhed": "skive", "valgfri": true }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld ginger ale i.", "Tilsæt grenadine og rør én gang."] },
+
+  { "id": "virgin-mule", "navn": "Virgin Mule", "beskrivelse": "Skarp ingefær og lime.", "smag": ["krydret", "frisk"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Kobberkrus eller highballglas", "farve": "#e8d7a0",
+    "ingredienser": [ { "id": "ginger-beer", "maengde": 15, "enhed": "cl" }, { "id": "limesaft", "maengde": 2, "enhed": "cl", "erstatning": ["lime"] }, { "id": "agurk", "maengde": 2, "enhed": "skiver", "valgfri": true }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld limesaft i.", "Top med ginger beer og rør én gang."] },
+
+  { "id": "hyldeblomstfizz", "navn": "Hyldeblomstfizz", "beskrivelse": "Sommerlig, let og frisk.", "smag": ["frisk", "soed"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Stort vinglas", "farve": "#e6ecaa",
+    "ingredienser": [ { "id": "hyldeblomstsaft", "maengde": 3, "enhed": "cl" }, { "id": "danskvand", "maengde": 14, "enhed": "cl" }, { "id": "citronsaft", "maengde": 1, "enhed": "cl", "erstatning": ["citron", "lime"] }, { "id": "mynte", "maengde": 4, "enhed": "blade", "valgfri": true }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld saft og citronsaft i.", "Top med danskvand og rør let."] },
+
+  { "id": "virgin-sunrise", "navn": "Virgin Sunrise", "beskrivelse": "Appelsin med en rød solopgang.", "smag": ["frugtig", "soed"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Highballglas", "farve": "#f4722a",
+    "ingredienser": [ { "id": "appelsinjuice", "maengde": 15, "enhed": "cl" }, { "id": "grenadine", "maengde": 1.5, "enhed": "cl" }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld juicen i.", "Hæld grenadine langsomt ned langs siden. Rør ikke."] },
+
+  { "id": "tranebaer-spritz", "navn": "Tranebær Spritz", "beskrivelse": "Tør og syrlig aperitif uden alkohol.", "smag": ["syrlig", "bitter"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Stort vinglas", "farve": "#c8324a",
+    "ingredienser": [ { "id": "tranebaerjuice", "maengde": 8, "enhed": "cl" }, { "id": "tonic", "maengde": 8, "enhed": "cl" }, { "id": "appelsin", "maengde": 1, "enhed": "skive", "valgfri": true }, { "id": "isterninger" } ],
+    "trin": ["Fyld vinglasset med is.", "Hæld tranebærjuice i.", "Top med tonic og pynt med appelsin."] },
+
+  { "id": "agurkecooler", "navn": "Agurkecooler", "beskrivelse": "Grøn, kølig og ikke for sød.", "smag": ["frisk"], "styrke": "alkoholfri", "svaerhed": 3, "glas": "Highballglas", "farve": "#bfe3c0",
+    "ingredienser": [ { "id": "agurk", "maengde": 4, "enhed": "skiver" }, { "id": "limesaft", "maengde": 2, "enhed": "cl", "erstatning": ["lime"] }, { "id": "sukkersirup", "maengde": 1.5, "enhed": "cl" }, { "id": "danskvand", "maengde": 12, "enhed": "cl" }, { "id": "isterninger" } ],
+    "trin": ["Mas agurk, limesaft og sirup i glasset med en mudler.", "Fyld med is.", "Top med danskvand og rør."] },
+
+  { "id": "ananas-fizz", "navn": "Ananas Fizz", "beskrivelse": "Tropisk og cremet skum.", "smag": ["frugtig", "cremet"], "styrke": "alkoholfri", "svaerhed": 3, "glas": "Highballglas", "farve": "#f3d15a",
+    "ingredienser": [ { "id": "ananasjuice", "maengde": 10, "enhed": "cl" }, { "id": "floede", "maengde": 3, "enhed": "cl" }, { "id": "grenadine", "maengde": 0.5, "enhed": "cl", "valgfri": true }, { "id": "isterninger" } ],
+    "trin": ["Kom det hele i en shaker med is.", "Ryst i 20 sekunder.", "Si over i et glas med frisk is."] },
+
+  { "id": "aeble-ingefaer", "navn": "Æble & Ingefær", "beskrivelse": "Æblemost med ingefærbid.", "smag": ["krydret", "frugtig"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Highballglas", "farve": "#d9a33c",
+    "ingredienser": [ { "id": "aeblejuice", "maengde": 10, "enhed": "cl" }, { "id": "ginger-beer", "maengde": 8, "enhed": "cl", "erstatning": ["ginger-ale"] }, { "id": "ingefaer", "maengde": 2, "enhed": "tynde skiver", "valgfri": true }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is og evt. ingefær.", "Hæld æblemost i.", "Top med ginger beer og rør én gang."] },
+
+  { "id": "virgin-mary", "navn": "Virgin Mary", "beskrivelse": "Krydret tomatdrink, mættende og voksen.", "smag": ["krydret"], "styrke": "alkoholfri", "svaerhed": 2, "glas": "Highballglas", "farve": "#c4301c",
+    "ingredienser": [ { "id": "tomatjuice", "maengde": 15, "enhed": "cl" }, { "id": "citronsaft", "maengde": 1.5, "enhed": "cl", "erstatning": ["citron"] }, { "id": "tabasco", "maengde": 2, "enhed": "stænk" }, { "id": "agurk", "maengde": 1, "enhed": "stav", "valgfri": true }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld tomatjuice og citronsaft i.", "Tilsæt tabasco, salt og peber.", "Rør godt."] },
+
+  { "id": "ananas-sunset", "navn": "Ananas Sunset", "beskrivelse": "Ananas og tranebær i to lag.", "smag": ["frugtig", "syrlig"], "styrke": "alkoholfri", "svaerhed": 1, "glas": "Highballglas", "farve": "#ee8a4a",
+    "ingredienser": [ { "id": "ananasjuice", "maengde": 10, "enhed": "cl" }, { "id": "tranebaerjuice", "maengde": 6, "enhed": "cl" }, { "id": "limesaft", "maengde": 1, "enhed": "cl", "valgfri": true }, { "id": "isterninger" } ],
+    "trin": ["Fyld glasset med is.", "Hæld ananasjuice og evt. limesaft i.", "Hæld tranebærjuice forsigtigt ovenpå."] }
+]

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <title>Tests</title>
+  <link rel="icon" href="data:,">
+  <style>body { font: 18px system-ui; padding: 20px } .ok { color: #0a6b1f } .fejl { color: #b00020; font-weight: 700 }</style>
+</head>
+<body>
+  <h1 id="resultat">Kører…</h1>
+  <ul id="liste"></ul>
+  <script src="./logic.js"></script>
+  <script>
+  (async () => {
+    const tests = [];
+    const test = (navn, fn) => tests.push([navn, fn]);
+    const sand = (v, besked) => { if (!v) throw new Error(besked || 'forventede sandt'); };
+    const lig = (a, b) => sand(JSON.stringify(a) === JSON.stringify(b), `fik ${JSON.stringify(a)}, forventede ${JSON.stringify(b)}`);
+    const hent = async (f) => (await fetch('./data/' + f, { cache: 'no-store' })).json();
+
+    const [ing, opsk, ind] = await Promise.all(['ingredients.json', 'recipes.json', 'indgange.json'].map(hent));
+    const I = Object.fromEntries(ing.map((i) => [i.id, i]));
+    const alt = Object.fromEntries(ing.map((i) => [i.id, 'har']));
+    const drink = { id: 'x', navn: 'X', smag: ['frisk'], styrke: 'mellem', svaerhed: 1, ingredienser: [
+      { id: 'gin' }, { id: 'lime', erstatning: ['citron'] }, { id: 'mynte', valgfri: true }] };
+
+    test('har og lav tæller, tom og ukendt gør ikke', () => {
+      sand(Logic.kanLaves(drink, { gin: 'har', lime: 'lav' }));
+      sand(!Logic.kanLaves(drink, { gin: 'tom', lime: 'har' }));
+      sand(!Logic.kanLaves(drink, {}));
+    });
+    test('erstatning bruges kun, når originalen mangler', () => {
+      lig(Logic.vaelg(drink.ingredienser[1], { citron: 'har' }), 'citron');
+      lig(Logic.vaelg(drink.ingredienser[1], { citron: 'har', lime: 'har' }), 'lime');
+      sand(Logic.kanLaves(drink, { gin: 'har', citron: 'lav' }));
+    });
+    test('valgfri ingrediens blokerer ikke', () => sand(Logic.kanLaves(drink, { gin: 'har', lime: 'har' })));
+    test('mangler 1 = præcis én nødvendig mangler', () => {
+      lig(Logic.manglerEn([drink], { gin: 'har' }).map((x) => x.mangler), [['lime']]);
+      lig(Logic.manglerEn([drink], {}), []);
+      lig(Logic.manglerEn([drink], alt), []);
+    });
+    test('allergener følger det, der faktisk bruges', () => {
+      const o = { ingredienser: [{ id: 'gin', erstatning: ['baileys'] }, { id: 'aeggehvide', valgfri: true }] };
+      lig(Logic.allergener(o, I, { gin: 'har' }), []);
+      lig(Logic.allergener(o, I, { baileys: 'har', aeggehvide: 'har' }), ['mælk', 'æg']);
+    });
+    test('søgning finder på navn og ingrediens', () => {
+      sand(Logic.soeg(opsk, 'negro', I).some((o) => o.id === 'negroni'));
+      sand(Logic.soeg(opsk, 'campari', I).some((o) => o.id === 'negroni'));
+      lig(Logic.soeg(opsk, 'findesikke', I), []);
+    });
+    test('søgning finder mærker, der er på bordet', () => {
+      const alle = Logic.medVarianter(opsk, I);
+      sand(Logic.soeg(alle, 'malibu', I, { malibu: 'har' }).some((o) => o.id === 'malibu-ananas'));
+      sand(Logic.soeg(alle, 'hendrick', I, { 'm-hendrick-s': 'har' }).some((o) => o.id === 'gin-tonic'));
+      lig(Logic.soeg(alle, 'hendrick', I, { gin: 'har' }), []);
+    });
+    test('quiz: uden alkohol giver aldrig alkohol', () => {
+      const svar = [{ krav: { alkohol: false } }, { oensker: { smag: 'bitter' } }];
+      const r = Logic.anbefal(opsk, svar, I, alt, 99);
+      sand(r.length >= 10 && r.every((f) => f.opskrift.styrke === 'alkoholfri'));
+    });
+    test('quiz: foreslår noget der minder om, når intet passer helt', () => {
+      const svar = [{ oensker: { smag: 'cremet' } }, { oensker: { spiritus: ['gin'] } }];
+      const r = Logic.anbefal(opsk, svar, I, alt);
+      sand(r.length > 0 && r.every((f) => !f.praecis));
+    });
+    test('quiz: kun drinks der kan laves', () => lig(Logic.anbefal(opsk, [], I, {}), []));
+
+    test('et mærke kan bruges, hvor grundtypen indgår', () => {
+      const med = { ...I, bacardi: { id: 'bacardi', variantAf: 'lys-rom', gruppe: 'rom' } };
+      const [mojito] = Logic.medVarianter(opsk.filter((o) => o.id === 'mojito'), med);
+      lig(Logic.vaelg(mojito.ingredienser[0], { bacardi: 'har' }), 'bacardi');
+      sand(Logic.bruger(mojito, 'bacardi'));
+    });
+    test('Malibu erstatter ikke almindelig rom, men har egne drinks under rom', () => {
+      const alle = Logic.medVarianter(opsk, I);
+      sand(!alle.filter((o) => o.id !== 'malibu-ananas').some((o) => o.id === 'mojito' && Logic.bruger(o, 'malibu')));
+      const malibu = alle.filter((o) => Logic.bruger(o, 'malibu'));
+      sand(malibu.length >= 2 && malibu.every((o) => Logic.spiritusGrupper(o, I).includes('rom')));
+    });
+    test('data: mærker peger på en grundtype med samme alkohol og allergener', () => {
+      ing.filter((i) => i.variantAf).forEach((i) => {
+        const g = I[i.variantAf];
+        sand(g && !g.variantAf && g.alkohol === i.alkohol && g.gruppe === i.gruppe, i.id);
+        lig([i.id, i.allergener], [i.id, g.allergener]);
+      });
+    });
+    test('data: hver spiritus og likør har mindst 4 drinks', () => {
+      const tynde = ing.filter((i) => !i.variantAf && i.alkohol && ['spiritus', 'likoer'].includes(i.kategori))
+        .map((i) => [i.id, opsk.filter((o) => o.ingredienser.some((l) => l.id === i.id)).length])
+        .filter(([, n]) => n < 4);
+      lig(tynde, []);
+    });
+    test('data: unikke id\'er og gyldige ingredienser', () => {
+      lig(new Set(ing.map((i) => i.id)).size, ing.length);
+      lig(new Set(opsk.map((o) => o.id)).size, opsk.length);
+      const kat = ['spiritus', 'likoer', 'vin_bobler', 'oel', 'sodavand', 'juice', 'sirup', 'frugt_urter', 'andet'];
+      ing.forEach((i) => sand(i.navn && kat.includes(i.kategori) && typeof i.alkohol === 'boolean' && Array.isArray(i.allergener), i.id));
+    });
+    test('data: alle ingrediens-id\'er i opskrifterne findes', () => {
+      const ukendte = opsk.flatMap((o) => o.ingredienser.flatMap((l) => [l.id, ...(l.erstatning || [])])).filter((id) => !I[id]);
+      lig(ukendte, []);
+    });
+    test('data: felter og tilladte værdier', () => {
+      const smag = ind.smag.map((s) => s.id);
+      opsk.forEach((o) => {
+        sand(o.navn && o.beskrivelse && o.glas && o.trin.length && /^#[0-9a-f]{6}$/i.test(o.farve), o.id);
+        sand(Logic.STYRKER.includes(o.styrke), o.id + ' styrke');
+        sand([1, 2, 3].includes(o.svaerhed), o.id + ' sværhed');
+        sand(o.smag.length && o.smag.every((s) => smag.includes(s)), o.id + ' smag');
+        o.ingredienser.forEach((l) => sand(l.id === 'isterninger' || (l.maengde > 0 && l.enhed), `${o.id}: ${l.id} mangler mål`));
+      });
+    });
+    test('data: alkoholfri drinks har ingen alkohol', () => {
+      opsk.forEach((o) => {
+        const alkohol = o.ingredienser.some((l) => [l.id, ...(l.erstatning || [])].some((id) => I[id].alkohol));
+        lig([o.id, alkohol], [o.id, o.styrke !== 'alkoholfri']);
+      });
+    });
+    test('data: ca. 40 drinks, mindst 10 alkoholfri, mindst halvdelen nemme', () => {
+      sand(opsk.length >= 38, 'antal ' + opsk.length);
+      sand(opsk.filter((o) => o.styrke === 'alkoholfri').length >= 10);
+      sand(opsk.filter((o) => o.svaerhed === 1).length * 2 >= opsk.length, 'for få nemme');
+    });
+    test('data: quiz har 3-5 spørgsmål med kendte værdier', () => {
+      sand(ind.quiz.length >= 3 && ind.quiz.length <= 5);
+      ind.quiz.forEach((q) => q.svar.forEach((s) => Object.entries(s.oensker || {}).forEach(([type, v]) => {
+        sand(['smag', 'spiritus', 'styrke'].includes(type), type);
+        if (type === 'spiritus') sand(v.every((g) => ing.some((i) => i.gruppe === g)), v.join());
+      })));
+    });
+
+    let fejl = 0;
+    for (const [navn, fn] of tests) {
+      const li = document.createElement('li');
+      try { fn(); li.className = 'ok'; li.textContent = '✓ ' + navn; }
+      catch (e) { fejl++; li.className = 'fejl'; li.textContent = `✗ ${navn}: ${e.message}`; }
+      document.getElementById('liste').append(li);
+    }
+    const r = document.getElementById('resultat');
+    r.textContent = fejl ? `${fejl} af ${tests.length} tests fejlede` : `Alle ${tests.length} tests er grønne (${opsk.length} drinks)`;
+    r.className = fejl ? 'fejl' : 'ok';
+  })().catch((e) => { document.getElementById('resultat').textContent = 'Testene kunne ikke køre: ' + e.message; });
+  </script>
+</body>
+</html>
