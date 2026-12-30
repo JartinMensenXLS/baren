@@ -101,8 +101,9 @@
     const flise = (tekst, sti, klasse) => knap(tekst, () => gaaTil(sti), 'flise ' + (klasse || ''));
     const findes = (type, id) => kan.some(FILTRE[type](id).passer);
     if (!kan.length) {
-      return [el('h1', {}, 'Baren er ikke klar endnu'),
-        el('p', {}, 'Der er ingen drinks, før lageret er markeret. Spørg værten.')];
+      return [el('h1', {}, 'Velkommen til baren'),
+        el('p', {}, 'Før I kan finde drinks, skal baren åbnes: man trykker på det, der står på bordet. Det tager et par minutter.'),
+        knap('Guide til at åbne baren', () => { guideTrin = 0; gaaTil('#/guide'); }, 'flise guld bred')];
     }
     const indgangene = el('div', {});
     const resultat = el('div', { class: 'kortliste', hidden: '' });
@@ -126,6 +127,62 @@
       if (tekst.trim()) visFundne(resultat, kan, tekst);
     };
     return [el('h1', {}, 'Hvad har du lyst til?'), soegefelt(soeg), resultat, indgangene];
+  }
+
+  // ---------- Guide til at åbne baren ----------
+  // Trin 0 er en velkomst, derefter ét trin pr. kategori, og til sidst en opsummering.
+  let guideTrin = 0;
+  function guide() {
+    const trin = Object.entries(KATEGORI)
+      .map(([kat, titel]) => ({ titel, varer: Object.values(ingredienser)
+        .filter((i) => i.kategori === kat && !ingredienser[i.variantAf])
+        .sort((a, b) => a.navn.localeCompare(b.navn, 'da')) }))
+      .filter((t) => t.varer.length);
+    const sidste = trin.length + 1;
+    const gaa = (n) => { guideTrin = n; vis(); };
+    const fejl = el('p', { class: 'advarsel', role: 'alert' });
+    const visFejl = () => { fejl.textContent = Store.fejl() || ''; fejl.hidden = !Store.fejl(); };
+    visFejl();
+    const nav = (naeste) => el('div', { class: 'guide-nav' },
+      guideTrin ? knap('‹ Forrige', () => gaa(guideTrin - 1), 'flise') : null, naeste);
+
+    if (guideTrin === 0) {
+      return [el('h1', {}, 'Sådan åbner du baren'),
+        el('p', {}, 'Du får vist varerne én gruppe ad gangen. Tryk på alt det, der står på bordet. Et flueben betyder, at vi har det. Husk også isterningerne, de ligger under "Andet".'),
+        nav(knap('Start', () => gaa(1), 'flise guld')),
+        el('p', { class: 'svag' }, 'Står det hele allerede fremme?'),
+        knap('Alt er på lager', () => {
+          Store.saetLager(Object.fromEntries(Object.keys(ingredienser).map((id) => [id, 'har'])));
+          gaa(sidste);
+        }, 'flise bred'),
+        fejl];
+    }
+    if (guideTrin >= sidste) {
+      const antal = mulige().length;
+      return [el('h1', {}, antal ? 'Baren er åben!' : 'Der er ingen drinks endnu'),
+        el('p', {}, antal ? `Der kan laves ${antal} ${antal === 1 ? 'drink' : 'drinks'}.`
+          : 'Der mangler noget. Gå tilbage og tryk på det, der står på bordet.'),
+        fejl,
+        nav(antal ? knap('Til forsiden', () => { guideTrin = 0; gaaTil('#/'); }, 'flise guld') : null),
+        el('p', { class: 'svag' }, 'Senere kan lageret ændres ved at holde fingeren på "✦ Baren" øverst.')];
+    }
+    const t = trin[guideTrin - 1];
+    const valg = t.varer.map((ing) => {
+      const paa = () => Store.status(ing.id) !== 'tom';
+      const k = knap('', () => { Store.saetStatus(ing.id, paa() ? 'tom' : 'har'); marker(); visFejl(); }, 'flise');
+      const marker = () => {
+        k.textContent = (paa() ? '✓ ' : '') + ing.navn;
+        k.setAttribute('aria-pressed', String(paa()));
+      };
+      marker();
+      return k;
+    });
+    return [el('p', { class: 'svag' }, `Trin ${guideTrin} af ${trin.length}`),
+      el('h1', {}, t.titel),
+      el('p', {}, 'Tryk på det, der står på bordet.'),
+      fejl,
+      el('div', { class: 'fliser guide-valg' }, valg),
+      nav(knap('Næste ›', () => gaa(guideTrin + 1), 'flise guld'))];
   }
 
   // ---------- Liste ----------
@@ -346,7 +403,8 @@
       knap('Alt er på lager', () => alt('har')),
       knap('Tøm alt', () => alt('tom')),
       foerAlle ? knap('Fortryd', () => saetAlle(foerAlle, null)) : null);
-    return [el('h1', {}, 'Lager'), status, offlineStatus(), fejl, temaValg(), hurtig, nyFlaske(),
+    return [el('h1', {}, 'Lager'), status, offlineStatus(), fejl, temaValg(),
+      knap('Guide til at åbne baren', () => { guideTrin = 0; gaaTil('#/guide'); }), hurtig, nyFlaske(),
       el('input', { type: 'search', placeholder: 'Søg vare eller mærke', 'aria-label': 'Søg vare', oninput: (e) => filtrer(e.target.value) }),
       genveje, foldAlle, grupper];
   }
@@ -378,7 +436,7 @@
     const [side = '', a, b] = location.hash.replace('#/', '').split('/');
     if (side !== 'quiz' && side !== 'opskrift') quizSvar = [];
     if (side !== 'admin') foerAlle = null;
-    const sider = { quiz, admin, liste: () => liste(a, b), opskrift: () => opskrift(a) };
+    const sider = { quiz, guide, admin, liste: () => liste(a, b), opskrift: () => opskrift(a) };
     main.replaceChildren(...(sider[side] || forside)().flat().filter(Boolean));
     document.getElementById('tilbage').hidden = !side;
     document.getElementById('hjem').hidden = !side;
@@ -392,8 +450,10 @@
   ['pointerup', 'pointerleave', 'pointercancel'].forEach((h) => logo.addEventListener(h, () => clearTimeout(tryk)));
   logo.addEventListener('contextmenu', (e) => e.preventDefault());
   document.getElementById('tilbage').addEventListener('click', () => {
-    // I quizzen går Tilbage ét spørgsmål tilbage.
-    if (location.hash === '#/quiz' && quizSvar.length) { quizSvar.pop(); vis(); } else history.back();
+    // I quizzen og guiden går Tilbage ét skridt tilbage.
+    if (location.hash === '#/quiz' && quizSvar.length) { quizSvar.pop(); vis(); }
+    else if (location.hash === '#/guide' && guideTrin) { guideTrin -= 1; vis(); }
+    else history.back();
   });
   document.getElementById('hjem').addEventListener('click', () => gaaTil('#/'));
   window.addEventListener('hashchange', vis);

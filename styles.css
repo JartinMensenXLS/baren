@@ -73,6 +73,10 @@ section { scroll-margin-top: 150px; }
 .vis-maerker { margin: 0 0 16px 24px; font-size: 20px; color: var(--guld); }
 .fjern { margin-left: 10px; font-size: 20px; }
 .etiket { background: #8fd18a; color: #10100c; font-weight: 700; border: 0; border-radius: 999px; padding: 8px 24px; }
+.flise.bred { width: 100%; }
+.guide-nav { display: flex; gap: 12px; margin: 20px 0; }
+.guide-nav .flise { flex: 1; }
+.guide-valg [aria-pressed="true"] { background: #8fd18a; color: #10100c; font-weight: 700; }
 
 @media (max-width: 560px) {
   .vare { grid-template-columns: repeat(3, 1fr); }
