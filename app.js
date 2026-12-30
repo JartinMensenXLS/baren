@@ -33,7 +33,7 @@
     const sikker = /^#[0-9a-f]{6}$/i.test(farve) ? farve : '#d9b25f';
     span.innerHTML = `<svg viewBox="0 0 48 64" aria-hidden="true">
       <path d="M11 20h26l-3 36H14z" fill="${sikker}"/>
-      <path d="M8 6h32l-4 52H12z" fill="none" stroke="#f4ead5" stroke-width="2"/></svg>`;
+      <path d="M8 6h32l-4 52H12z" fill="none" stroke="currentColor" stroke-width="2"/></svg>`;
     return span;
   }
 
@@ -41,6 +41,28 @@
   function byg() {
     ingredienser = Object.fromEntries(Store.flet(startIngredienser, Store.egneIngredienser()).map((i) => [i.id, i]));
     opskrifter = Logic.medVarianter(Store.flet(startOpskrifter, Store.egneOpskrifter()), ingredienser);
+  }
+
+  // ---------- Udseende ----------
+  // Mørk er standard. Valget gemmes sammen med lageret.
+  function brugTema() {
+    const lys = Store.indstilling('tema') === 'lys';
+    document.documentElement.dataset.tema = lys ? 'lys' : 'moerk';
+    document.querySelector('meta[name="theme-color"]').content = lys ? '#f7f1e3' : '#0e0d12';
+  }
+  brugTema();
+
+  function temaValg() {
+    const knapper = [['moerk', 'Mørk baggrund'], ['lys', 'Lys baggrund']].map(([tema, titel]) => {
+      const k = knap(titel, () => {
+        Store.saetIndstilling('tema', tema);
+        brugTema();
+        knapper.forEach((b) => b.setAttribute('aria-pressed', String(b === k)));
+      });
+      k.setAttribute('aria-pressed', String((Store.indstilling('tema') === 'lys') === (tema === 'lys')));
+      return k;
+    });
+    return el('div', { class: 'flasker', role: 'group', 'aria-label': 'Udseende' }, knapper);
   }
 
   // ---------- Indgange ----------
@@ -316,7 +338,7 @@
       knap('Alt er på lager', () => alt('har')),
       knap('Tøm alt', () => alt('tom')),
       foerAlle ? knap('Fortryd', () => saetAlle(foerAlle, null)) : null);
-    return [el('h1', {}, 'Lager'), status, offlineStatus(), fejl, hurtig, nyFlaske(),
+    return [el('h1', {}, 'Lager'), status, offlineStatus(), fejl, temaValg(), hurtig, nyFlaske(),
       el('input', { type: 'search', placeholder: 'Søg vare eller mærke', 'aria-label': 'Søg vare', oninput: (e) => filtrer(e.target.value) }),
       genveje, foldAlle, grupper];
   }

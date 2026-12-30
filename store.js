@@ -58,6 +58,12 @@ const Store = (() => {
     return gem();
   }
 
+  function saetIndstilling(navn, vaerdi) {
+    hent();
+    data.indstillinger[navn] = vaerdi;
+    return gem();
+  }
+
   // Startdata med de gemte egne poster lagt ovenpå (samme id vinder).
   const flet = (start, egne) => Object.values(Object.fromEntries([...start, ...egne].map((x) => [x.id, x])));
 
@@ -66,6 +72,8 @@ const Store = (() => {
     hent,
     saetStatus,
     saetLager,
+    saetIndstilling,
+    indstilling: (navn) => data.indstillinger[navn],
     gemIngrediens,
     fjernIngrediens,
     flet,
