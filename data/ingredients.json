@@ -47,6 +47,7 @@
   { "id": "aeblejuice", "navn": "Æblemost", "kategori": "juice", "alkohol": false, "allergener": [] },
   { "id": "tomatjuice", "navn": "Tomatjuice", "kategori": "juice", "alkohol": false, "allergener": [] },
   { "id": "limesaft", "navn": "Limesaft", "kategori": "juice", "alkohol": false, "allergener": [] },
+  { "id": "mangosirup", "navn": "Mangosirup", "kategori": "sirup", "alkohol": false, "allergener": [] },
   { "id": "citronsaft", "navn": "Citronsaft", "kategori": "juice", "alkohol": false, "allergener": [] },
   { "id": "sukkersirup", "navn": "Sukkersirup", "kategori": "sirup", "alkohol": false, "allergener": [] },
   { "id": "grenadine", "navn": "Grenadine", "kategori": "sirup", "alkohol": false, "allergener": [] },
