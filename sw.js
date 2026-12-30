@@ -1,6 +1,6 @@
 // Service worker: gemmer alle appens filer, så den virker uden net.
 // HÆV VERSION ved hver ændring, der udgives – ellers viser iPad'en den gamle.
-const VERSION = 4;
+const VERSION = 5;
 const CACHE = 'baren-v' + VERSION;
 const FILER = [
   './', './index.html', './styles.css', './app.js', './logic.js', './store.js',

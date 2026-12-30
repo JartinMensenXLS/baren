@@ -160,6 +160,13 @@
   }
 
   // ---------- Opskrift ----------
+  // Etiketten vises kun, hvis den alkoholfri udgave kan laves med det på bordet.
+  function alternativEtiket(o) {
+    const alt = opskrifter.find((x) => x.id === o.alternativ);
+    return alt && Logic.kanLaves(alt, Store.lager())
+      ? knap('Alkoholfrit alternativ!', () => gaaTil('#/opskrift/' + alt.id), 'etiket') : null;
+  }
+
   function opskrift(id) {
     const o = opskrifter.find((x) => x.id === id);
     if (!o) return [el('h1', {}, 'Drinken findes ikke')];
@@ -185,7 +192,8 @@
       el('div', { class: 'top' }, glas(o.farve), el('div', {},
         el('h1', {}, o.navn),
         el('p', {}, o.beskrivelse),
-        el('p', { class: 'svag' }, `${STYRKE[o.styrke]} · ${o.glas}`))),
+        el('p', { class: 'svag' }, `${STYRKE[o.styrke]} · ${o.glas}`),
+        alternativEtiket(o))),
       !Logic.kanLaves(o, lager) ? el('p', { class: 'advarsel' }, 'Denne drink kan ikke laves lige nu.') : null,
       allergi.length ? el('p', { class: 'advarsel' }, 'Indeholder: ' + allergi.join(', ')) : null,
       el('h2', {}, 'Til 1 glas'),

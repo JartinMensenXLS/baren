@@ -119,6 +119,12 @@
         lig([o.id, alkohol], [o.id, o.styrke !== 'alkoholfri']);
       });
     });
+    test('data: alkoholfrie alternativer peger på en alkoholfri drink', () => {
+      opsk.filter((o) => o.alternativ).forEach((o) => {
+        const alt = opsk.find((x) => x.id === o.alternativ);
+        lig([o.id, alt && alt.styrke, o.styrke !== 'alkoholfri'], [o.id, 'alkoholfri', true]);
+      });
+    });
     test('data: ca. 40 drinks, mindst 10 alkoholfri, mindst halvdelen nemme', () => {
       sand(opsk.length >= 38, 'antal ' + opsk.length);
       sand(opsk.filter((o) => o.styrke === 'alkoholfri').length >= 10);
